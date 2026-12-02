@@ -42,15 +42,15 @@
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
       "bundle_id" : "local.studiohub.standalone",
-      "bytes" : 1484300800,
+      "bytes" : 1484322816,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.264\/984eb5363ff6-Hub.Studio.KH-0.6.264.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.265\/430533c218e9-Hub.Studio.KH-0.6.265.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/86d5656dfddc-icon.png",
       "id" : "hub",
       "min_macos" : "14.0",
       "name" : "Hub Studio KH",
-      "sha256" : "984eb5363ff65ddc405b156c448f32f3c220c4e8912478ee570f8e9139c7dcde",
-      "version" : "0.6.264"
+      "sha256" : "430533c218e9d64d260f5799b66796910919bb1b288a459b180faf042ca086b3",
+      "version" : "0.6.265"
     },
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-02T14:56:26.275Z",
+  "generated_at" : "2026-12-02T17:49:52.076Z",
   "schema" : 1
 }
