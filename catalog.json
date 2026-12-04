@@ -27,30 +27,30 @@
       "version" : "0.6.8"
     },
     {
-      "blurb" : "One address in front of your Macs and cloud models.",
+      "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 68614700,
+      "bytes" : 69224845,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.318\/3c506741ed79-Gateway.Studio.KH-0.2.318-7b9a538f-202612030932.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.320\/b8008379175e-Gateway.Studio.KH-0.2.320-eef447d5-202612041024.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "3c506741ed7968bf528bb06e817b38f8e34eabbb44ebfefc3256da6b3f73142c",
-      "version" : "0.2.318"
+      "sha256" : "b8008379175edc7f13fa5f14e72e104668ee78e23131f17d513931e27edfd17d",
+      "version" : "0.2.320"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
       "bundle_id" : "local.studiohub.standalone",
-      "bytes" : 1484322816,
+      "bytes" : 1483917824,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.265\/430533c218e9-Hub.Studio.KH-0.6.265.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.266\/648ee6e4bb00-Hub.Studio.KH-0.6.266.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/86d5656dfddc-icon.png",
       "id" : "hub",
       "min_macos" : "14.0",
       "name" : "Hub Studio KH",
-      "sha256" : "430533c218e9d64d260f5799b66796910919bb1b288a459b180faf042ca086b3",
-      "version" : "0.6.265"
+      "sha256" : "648ee6e4bb00a0d3433be8897ec02e35d7d9652f26f223731c46b9f6cc7307a8",
+      "version" : "0.6.266"
     },
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
@@ -120,15 +120,15 @@
     {
       "blurb" : "Keeps browser accounts signed in and paired with Gateway.",
       "bundle_id" : "kh.relay.desktop",
-      "bytes" : 6108468,
+      "bytes" : 5871225,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.41\/fbb5b4e3b079-Relay.Studio.KH_0.3.41_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.42\/66e4ede29712-Relay.Studio.KH_0.3.42_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/67380f6a4369-icon.png",
       "id" : "relay-studio",
       "min_macos" : "10.13",
       "name" : "Relay Studio KH",
-      "sha256" : "fbb5b4e3b0795744c10887b21abaceb71a2b7732c6214808837218ec4dffc44e",
-      "version" : "0.3.41"
+      "sha256" : "66e4ede29712d036a5921285b6cc1b8ec445fd7fea773ca2069ff06951b6884f",
+      "version" : "0.3.42"
     },
     {
       "blurb" : "Keep your drives, NAS shares and archives mounted and tidy.",
@@ -146,15 +146,15 @@
     {
       "blurb" : "Turns an idea into a finished, upload-ready YouTube episode.",
       "bundle_id" : "com.storystudio.kh",
-      "bytes" : 264676494,
+      "bytes" : 265013817,
       "category" : "entertainment",
-      "download_url" : "https:\/\/github.com\/theng12\/story-studio-kh\/releases\/download\/1.4.422\/Story.Studio.KH.1.4.422-arm64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/story-studio-kh\/releases\/download\/1.4.423\/4da9e3f17aef-Story.Studio.KH.1.4.423-arm64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/547dd3d56fd7-icon.png",
       "id" : "story-studio",
       "min_macos" : "12.0",
       "name" : "Story Studio KH",
-      "sha256" : "6da98fb24aa9cb107a72c05fe5ec427224878c7f3544561864446c87463d7534",
-      "version" : "1.4.422"
+      "sha256" : "4da9e3f17aef0951258a97cf25a5e281adac58240fdb23a28d6ad6b9b6bcd81c",
+      "version" : "1.4.423"
     },
     {
       "blurb" : "Posts one caption to your social accounts.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-03T10:13:48.069Z",
+  "generated_at" : "2026-12-04T14:24:03.321Z",
   "schema" : 1
 }
