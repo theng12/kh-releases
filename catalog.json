@@ -29,15 +29,15 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 67814269,
+      "bytes" : 65316658,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.321\/73684da7d6bf-Gateway.Studio.KH-0.2.321-f24a9754-202612041712.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.322\/4be934a39836-Gateway.Studio.KH-0.2.322-99b54c01-202612041835.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "73684da7d6bfc864117a17073897cd4d5bf7f91996727431297e3d63a0611a5d",
-      "version" : "0.2.321"
+      "sha256" : "4be934a39836b2a9fcdcb701695dec7a305c0d2a2c22c9cf728504c426ff44f7",
+      "version" : "0.2.322"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
@@ -55,15 +55,15 @@
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
       "bundle_id" : "com.khupdater.launcher",
-      "bytes" : 9614276,
+      "bytes" : 9657795,
       "category" : "system",
-      "download_url" : "https:\/\/github.com\/theng12\/update-studio-kh\/releases\/download\/0.1.91\/943202d956e1-Studio-Launcher-KH-0.1.91.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/update-studio-kh\/releases\/download\/0.1.92\/e3444e8e20cb-Studio-Launcher-KH-0.1.92.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/a1b2dd8452e4-icon.png",
       "id" : "launcher",
       "min_macos" : "13.0",
       "name" : "Studio Launcher KH",
-      "sha256" : "943202d956e112ccff2cc2c0dd4f4250851f56be748da17e60c8757e5bc95ce0",
-      "version" : "0.1.91"
+      "sha256" : "e3444e8e20cb79536eafd308f2862cebbd27f37737b73e93e7d189affadf2510",
+      "version" : "0.1.92"
     },
     {
       "blurb" : "The media library behind your downloads, in one private window.",
@@ -81,15 +81,15 @@
     {
       "blurb" : "Product photos, labels and catalogs, from one product library",
       "bundle_id" : "com.terranash.mediastudiokh",
-      "bytes" : 256407636,
+      "bytes" : 256823222,
       "category" : "business",
-      "download_url" : "https:\/\/github.com\/theng12\/business-studio-kh\/releases\/download\/0.1.130\/facb3eb47f0d-Business.Studio.KH-0.1.130.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/business-studio-kh\/releases\/download\/0.1.131\/ab3ac0b45c51-Business.Studio.KH-0.1.131.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/089e1ba391ae-icon.png",
       "id" : "media-studio",
       "min_macos" : "12.0.0",
       "name" : "Business Studio KH",
-      "sha256" : "facb3eb47f0d778dfdffa4ce36efef3da715fad0ed8dce23405600e353f0f307",
-      "version" : "0.1.130"
+      "sha256" : "ab3ac0b45c5176f07f14747e68c4453c35128954b198b4d87e4fe04fde82fd3f",
+      "version" : "0.1.131"
     },
     {
       "blurb" : "Your whole music library on this Mac, played from one window.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-04T18:16:27.214Z",
+  "generated_at" : "2026-12-04T18:44:21.060Z",
   "schema" : 1
 }
