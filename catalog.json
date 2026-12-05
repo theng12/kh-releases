@@ -42,28 +42,28 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 65495930,
+      "bytes" : 63835793,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.326\/bbc48c1f5fae-Gateway.Studio.KH-0.2.326-e8171163-202612051444.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.327\/9a87ebf401be-Gateway.Studio.KH-0.2.327-baf84136-202612051548.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "bbc48c1f5faedee4a17f28582da2a1b21f69510aa303915ea09c172b8f778fc7",
-      "version" : "0.2.326"
+      "sha256" : "9a87ebf401be3091a66e585d981ba3e6131eed801613d86bf64db74f24d0879d",
+      "version" : "0.2.327"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
       "bundle_id" : "local.studiohub.standalone",
-      "bytes" : 1483917824,
+      "bytes" : 1485019648,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.266\/648ee6e4bb00-Hub.Studio.KH-0.6.266.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.267\/baeeca743598-Hub.Studio.KH-0.6.267.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/86d5656dfddc-icon.png",
       "id" : "hub",
       "min_macos" : "14.0",
       "name" : "Hub Studio KH",
-      "sha256" : "648ee6e4bb00a0d3433be8897ec02e35d7d9652f26f223731c46b9f6cc7307a8",
-      "version" : "0.6.266"
+      "sha256" : "baeeca7435982092fb3a77e14f7bd6118c8aa4439bf64cdb16c8057bf486177a",
+      "version" : "0.6.267"
     },
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
@@ -120,15 +120,15 @@
     {
       "blurb" : "Keeps browser accounts signed in and paired with Gateway.",
       "bundle_id" : "kh.relay.desktop",
-      "bytes" : 5973094,
+      "bytes" : 5973217,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.48\/cce3516b6bc7-Relay.Studio.KH_0.3.48_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.49\/26296951224a-Relay.Studio.KH_0.3.49_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/67380f6a4369-icon.png",
       "id" : "relay-studio",
       "min_macos" : "10.13",
       "name" : "Relay Studio KH",
-      "sha256" : "cce3516b6bc74ff0d02bb74d0749539b1ad8e276f8d771803f006c1857c8b27e",
-      "version" : "0.3.48"
+      "sha256" : "26296951224a6c828e6aba64e10a535daada505e13289af8a0130b523a17ec06",
+      "version" : "0.3.49"
     },
     {
       "blurb" : "Keep your drives, NAS shares and archives mounted and tidy.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-05T14:50:31.182Z",
+  "generated_at" : "2026-12-05T16:22:41.542Z",
   "schema" : 1
 }
