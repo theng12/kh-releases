@@ -1,6 +1,19 @@
 {
   "apps" : [
     {
+      "blurb" : "Product photos, labels and catalogs, from one product library",
+      "bundle_id" : "com.terranash.mediastudiokh",
+      "bytes" : 256823222,
+      "category" : "business",
+      "download_url" : "https:\/\/github.com\/theng12\/business-studio-kh\/releases\/download\/0.1.131\/ab3ac0b45c51-Business.Studio.KH-0.1.131.dmg",
+      "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/49e433d3a974-icon.png",
+      "id" : "business-studio",
+      "min_macos" : "12.0.0",
+      "name" : "Business Studio KH",
+      "sha256" : "ab3ac0b45c5176f07f14747e68c4453c35128954b198b4d87e4fe04fde82fd3f",
+      "version" : "0.1.131"
+    },
+    {
       "blurb" : "Set the brightness of external monitors from the menu bar.",
       "bundle_id" : "app.displaysstudiokh.desktop",
       "bytes" : 4780776,
@@ -77,19 +90,6 @@
       "name" : "Library Studio KH",
       "sha256" : "b2a0c6314a9b006c7e54ed00463b1aa18ca225a1b7bbd8c211af7d9cf1a38654",
       "version" : "0.7.42"
-    },
-    {
-      "blurb" : "Product photos, labels and catalogs, from one product library",
-      "bundle_id" : "com.terranash.mediastudiokh",
-      "bytes" : 256823222,
-      "category" : "business",
-      "download_url" : "https:\/\/github.com\/theng12\/business-studio-kh\/releases\/download\/0.1.131\/ab3ac0b45c51-Business.Studio.KH-0.1.131.dmg",
-      "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/089e1ba391ae-icon.png",
-      "id" : "media-studio",
-      "min_macos" : "12.0.0",
-      "name" : "Business Studio KH",
-      "sha256" : "ab3ac0b45c5176f07f14747e68c4453c35128954b198b4d87e4fe04fde82fd3f",
-      "version" : "0.1.131"
     },
     {
       "blurb" : "Your whole music library on this Mac, played from one window.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-04T19:26:18.999Z",
+  "generated_at" : "2026-12-05T01:24:05.130Z",
   "schema" : 1
 }
