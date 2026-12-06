@@ -42,15 +42,15 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 65120387,
+      "bytes" : 64867317,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.329\/87af2b449994-Gateway.Studio.KH-0.2.329-657c0cd2-202612060309.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.330\/09aaffd9cbfa-Gateway.Studio.KH-0.2.330-c721299b-202612060424.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "87af2b4499943f5e168a0f2fd37f7dbf186152b8778c11ef2c0e3c554ada6751",
-      "version" : "0.2.329"
+      "sha256" : "09aaffd9cbfad3fc64a6552032d1980cdbdfafe8e5f7fecd535e69da11906322",
+      "version" : "0.2.330"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
@@ -120,15 +120,15 @@
     {
       "blurb" : "Keeps browser accounts signed in and paired with Gateway.",
       "bundle_id" : "kh.relay.desktop",
-      "bytes" : 5976827,
+      "bytes" : 6036863,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.51\/84a0dd839a9e-Relay.Studio.KH_0.3.51_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.52\/5be2fb26d1d3-Relay.Studio.KH_0.3.52_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/67380f6a4369-icon.png",
       "id" : "relay-studio",
       "min_macos" : "10.13",
       "name" : "Relay Studio KH",
-      "sha256" : "84a0dd839a9e4285c2e5a647ebc9db3ce206ff1059267125cf6663a9af34a8be",
-      "version" : "0.3.51"
+      "sha256" : "5be2fb26d1d38e76a497780de6c037f832bea7ccd3f4e67bf6ca1efad2b360a6",
+      "version" : "0.3.52"
     },
     {
       "blurb" : "Keep your drives, NAS shares and archives mounted and tidy.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-06T03:16:57.424Z",
+  "generated_at" : "2026-12-06T04:31:48.238Z",
   "schema" : 1
 }
