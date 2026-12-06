@@ -42,28 +42,28 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 65372640,
+      "bytes" : 64028209,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.331\/c78bf24891b4-Gateway.Studio.KH-0.2.331-bc9e77fb-202612060626.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.332\/65c07afdb952-Gateway.Studio.KH-0.2.332-08d88f4f-202612060828.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "c78bf24891b43b64589527ae5332139c5712ab343f73badb4e22d1d6074fe84a",
-      "version" : "0.2.331"
+      "sha256" : "65c07afdb952d322e795eaf97688d6ce8c34ad886bca7146017653e003a90aa4",
+      "version" : "0.2.332"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
       "bundle_id" : "local.studiohub.standalone",
-      "bytes" : 1485019648,
+      "bytes" : 1484900352,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.267\/baeeca743598-Hub.Studio.KH-0.6.267.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/hub-studio-kh\/releases\/download\/0.6.268\/4e87748c20c5-Hub.Studio.KH-0.6.268.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/86d5656dfddc-icon.png",
       "id" : "hub",
       "min_macos" : "14.0",
       "name" : "Hub Studio KH",
-      "sha256" : "baeeca7435982092fb3a77e14f7bd6118c8aa4439bf64cdb16c8057bf486177a",
-      "version" : "0.6.267"
+      "sha256" : "4e87748c20c590ad047ccd2c91b26c4d603a5552e93e5ae6bebda86a612742b9",
+      "version" : "0.6.268"
     },
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-06T06:33:31.403Z",
+  "generated_at" : "2026-12-06T08:57:49.170Z",
   "schema" : 1
 }
