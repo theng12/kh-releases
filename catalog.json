@@ -42,15 +42,15 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 63978841,
+      "bytes" : 68793072,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.334\/2bbe637236f5-Gateway.Studio.KH-0.2.334-48214494-202612070755.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/gateway-studio-kh\/releases\/download\/0.2.335\/fa3f1e14fa30-Gateway.Studio.KH-0.2.335-9bcec80b-202612071022.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "2bbe637236f5a2106d8c65a1ff840cb922d887757a2f2197647b97c2e777e6d8",
-      "version" : "0.2.334"
+      "sha256" : "fa3f1e14fa30be2ce7afb2ad875a7e7a987d28edb348c8e0c3408c7493bff151",
+      "version" : "0.2.335"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
@@ -94,15 +94,15 @@
     {
       "blurb" : "Your whole music library on this Mac, played from one window.",
       "bundle_id" : "app.tuneharbor.desktop",
-      "bytes" : 142137151,
+      "bytes" : 142041137,
       "category" : "entertainment",
-      "download_url" : "https:\/\/github.com\/theng12\/music-studio-kh\/releases\/download\/music-studio-0.3.22\/e87c9eea8cb8-Music.Studio.KH-0.3.22.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/music-studio-kh\/releases\/download\/music-studio-0.3.23\/e9831c323a80-Music.Studio.KH-0.3.23.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/f10a4825bc34-icon.png",
       "id" : "music-studio",
       "min_macos" : "13.0",
       "name" : "Music Studio KH",
-      "sha256" : "e87c9eea8cb8d49c342d0f47b9c1200ba34b255e253b4d0126adc3f9845fda6e",
-      "version" : "0.3.22"
+      "sha256" : "e9831c323a80a049843eccdd73f0a2dc27636ba96b38890b14d959fb039f0902",
+      "version" : "0.3.23"
     },
     {
       "blurb" : "Print from any device to a USB-only printer",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-07T08:04:30.107Z",
+  "generated_at" : "2026-12-07T12:12:24.412Z",
   "schema" : 1
 }
