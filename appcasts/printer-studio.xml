@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Printer Studio KH</title>
+    <link>https://theng12.github.io/printer-studio-kh/appcast.xml</link>
+    <description>Printer Studio KH releases</description>
+    <language>en</language>
+    <item>
+      <title>1.0.49</title>
+      <pubDate>Fri, 27 Nov 2026 13:05:00 +0700</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[The sidebar stops moving when it is clicked or an action runs, a phone print that fails now says which step is stuck and how to fix it, and Overview opens with a guided Start here path.]]></description>
+      <enclosure url="https://github.com/theng12/kh-releases/releases/download/printer-studio-1.0.49/3399ddb26e7c-Printer.Studio.KH-1.0.49.dmg"
+                 sparkle:edSignature="pf8xUqxNq8n/RAgp3K5OAHa1yX/fCWmF9esBPqNfzBILHjjk1FbQMsGBGNrNAjUnSUklwHfSjoSL1axC7EzLBw=="
+                 length="4696382"
+                 type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>1.0.48</title>
+      <pubDate>Thu, 26 Nov 2026 22:35:00 +0700</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Seven fast checks now run in every release gate, two full-UI checks pin the compatible macOS SDK, and every receipt names the checks no gate runs. Nothing in the app itself changed.]]></description>
+      <enclosure url="https://github.com/theng12/printer-studio-kh/releases/download/1.0.48/Printer.Studio.KH-1.0.48.dmg"
+                 sparkle:edSignature="dvNKEQB0VGixTyjt+fD0NlR7N9lmPREQEimXFrssDhf2+QrYls9PF3NGU6tIPY1Fy8gC18uMKXOMjT46SkbiAg=="
+                 length="4597909"
+                 type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>1.0.47</title>
+      <pubDate>Thu, 26 Nov 2026 18:10:00 +0700</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Finished installers are kept as the newest one and the one before it, and the copy kept is still checked against the release that built it. No screen changed.]]></description>
+      <enclosure url="https://github.com/theng12/printer-studio-kh/releases/download/1.0.47/Printer.Studio.KH-1.0.47.dmg"
+                 sparkle:edSignature="xASlydbSIkZQ5iol4rMeurfWJpi9qyBW6IDut8X+Fw5x7kKhcmYUYz4IJBUfpurpuEVyl1vmOuEmyrmRZ1T7DA=="
+                 length="4598200"
+                 type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>1.0.46</title>
+      <pubDate>Wed, 25 Nov 2026 22:05:00 +0700</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[The build finds the same tools whichever shell runs it, and says which versions it used. Nothing about the app itself changed.]]></description>
+      <enclosure url="https://github.com/theng12/printer-studio-kh/releases/download/1.0.46/Printer.Studio.KH-1.0.46.dmg"
+                 sparkle:edSignature="TyRR7EIp2rnA4CeLzNAw0dalJmeV1qKtRkrWQMkz90r2n8u3U6nx3Hu3OsNu2GtVHnVcSrZYkj0uKMIH2SaCBg=="
+                 length="4598040"
+                 type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>1.0.45</title>
+      <pubDate>Tue, 24 Nov 2026 17:12:05 +0700</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Taking the app off this Mac now refuses to run without your confirmation, and the release check starts the app the installer actually ships.]]></description>
+      <enclosure url="https://github.com/theng12/printer-studio-kh/releases/download/1.0.45/c989484b69f7-Printer.Studio.KH-1.0.45.dmg"
+                 sparkle:edSignature="fs5HbFAZLkBbjixQGcmq8BwPEDA/zr/L5ZnZxm79DNf800XxOKEHUro+r2QPzBLe4wR48Wtpa2f1qR+e6hAlAA=="
+                 length="4597721"
+                 type="application/octet-stream"/>
+    </item>
+    <item>
+      <title>1.0.44</title>
+      <pubDate>Mon, 23 Nov 2026 23:25:00 +0700</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA["Check for updates" now asks the same feed the app updates from, and says "could not check" instead of claiming you are up to date.]]></description>
+      <enclosure url="https://github.com/theng12/printer-studio-kh/releases/download/1.0.44/bcf5c0afbd05-Printer.Studio.KH-1.0.44.dmg"
+                 sparkle:edSignature="gzuV76yIWNzy7CFfl3TPFF48IN9X51qpvPMP75ImsgVEuOrEmxgXGEMuaZa/Oeeidadmk1KZ6NvML+yG2QeFBg=="
+                 length="4589034"
+                 type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
