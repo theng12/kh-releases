@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Library Studio KH</title>
+    <link>https://theng12.github.io/library-studio-kh/appcast.xml</link>
+    <description>Library Studio KH updates</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.7.42</title>
+      <pubDate>Tue, 01 Dec 2026 08:47:34 +0000</pubDate>
+      <sparkle:version>0.7.42</sparkle:version>
+      <sparkle:shortVersionString>0.7.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[A very large film no longer counts as a stuck folder. The tidy-up checks each import by reading through it, and the last release treated "no file finished in a minute" as stuck — which one 70 GB film can never do, so it was reported as a problem while it was being read perfectly. It now counts the bytes it has read, so a huge file keeps working and only a folder that truly stops is given up on.]]></description>
+      <enclosure url="https://github.com/theng12/kh-releases/releases/download/library-studio-0.7.42/b2a0c6314a9b-Library.Studio.KH_0.7.42_aarch64.dmg" sparkle:edSignature="62RExrKkYHBJo99D2o04gDvuhqB8gdNQAoJWgIaxQuc8K57Y55CgPgrxj0Q25MTF94sAe+w3Wtj6wxd46nmgDQ==" length="13078517" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
