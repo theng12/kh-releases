@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Displays Studio KH</title>
+    <link>https://theng12.github.io/displays-studio-kh/appcast.xml</link>
+    <description>Displays Studio KH updates</description>
+    <language>en</language>
+    <item>
+      <title>0.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 04:37:56 +0000</pubDate>
+      <sparkle:version>0.2.0</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/theng12/kh-releases/releases/download/displays-studio-0.2.0/700072a21414-Displays.Studio.KH-0.2.0.dmg"
+                 length="5106734"
+                 type="application/octet-stream"
+                 sparkle:edSignature="0y7XZZX+wXm7TqKu4QF3zoa6AZJ6dV4hG8Llm963elCQbWF2LVeMSMAye/LJWRUvfkp9KSn0Sihw76ttfUoeCQ=="/>
+    </item>
+    <item>
+      <title>0.1.19</title>
+      <pubDate>Fri, 27 Nov 2026 09:51:52 +0000</pubDate>
+      <sparkle:version>0.1.19</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/theng12/displays-studio-kh/releases/download/0.1.19/774482f4f19b-Displays.Studio.KH-0.1.19.dmg"
+                 length="4780776"
+                 type="application/octet-stream"
+                 sparkle:edSignature="hIl1Mj+7YLXVlp7vCTr4kFULtC1Y1EA+O1Nepm5mKY7wftN8szurNsNdz7BXVAHXi/TDdveV0JrB6N6sXi0DAQ=="/>
+    </item>
+    <item>
+      <title>0.1.18</title>
+      <pubDate>Wed, 25 Nov 2026 15:50:02 +0000</pubDate>
+      <sparkle:version>0.1.18</sparkle:version>
+      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/theng12/displays-studio-kh/releases/download/0.1.18/8dcc97733002-Displays.Studio.KH-0.1.18.dmg"
+                 length="4786948"
+                 type="application/octet-stream"
+                 sparkle:edSignature="FQ9fhpY1nAFe9i3r0TIcwqvIP7V7FON+FgVg4u8RAwdmIAaRI++x2/hiYqr1iU1gXVpifuAOEXYClKUhgbduBA=="/>
+    </item>
+  </channel>
+</rss>
