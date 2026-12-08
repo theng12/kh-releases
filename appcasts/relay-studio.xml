@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Relay Studio KH</title>
+    <link>https://theng12.github.io/relay-studio-kh/appcast.xml</link>
+    <description>Relay Studio KH releases</description>
+    <language>en</language>
+    <item>
+      <title>0.3.58</title>
+      <pubDate>Tue, 08 Dec 2026 18:16:48 -0000</pubDate>
+      <sparkle:version>0.3.58</sparkle:version>
+      <sparkle:shortVersionString>0.3.58</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Falls back to evaluating extension storage inside the background panel page when a Chrome MV3 service worker is asleep, fixes stalled-worker auto-heal to escalate to a clean Chrome recycle instead of looping reseed, and bundles Story Studio Extension 1.2.13 (auto-reloads Flow tab after 2 consecutive error-7 rejections).</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.58/d5de15fa74d6-Relay.Studio.KH_0.3.58_aarch64.dmg"
+        length="6113686"
+        type="application/octet-stream"
+        sparkle:edSignature="171ja9tgvQMGPtq2VwZRg4DNNTL0TI7QXg5EutoMP8HFBinjA3TO0YOMeg2gYx+N7lNAcczVzu70W4l/2HbcAg==" />
+    </item>
+    <item>
+      <title>0.3.57</title>
+      <pubDate>Tue, 08 Dec 2026 17:44:45 -0000</pubDate>
+      <sparkle:version>0.3.57</sparkle:version>
+      <sparkle:shortVersionString>0.3.57</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Relay Studio KH 0.3.57 bundles Story Studio Extension 1.2.12 (idempotent MV3 alarm, storage.onChanged wake, 8s restart retry alarm, Veo 3.1 Lite I2V), wakes slow MV3 service workers and falls back to Chrome Extensions.*StorageItems seeding, clears stale prepared state on seed errors, and monitors Gateway ManagerView to wake/re-seed or recycle offline or unresponsive Chrome profiles after Gateway restarts.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/relay-studio-kh/releases/download/relay-studio-0.3.57/c1230c2285e9-Relay.Studio.KH_0.3.57_aarch64.dmg"
+        length="6112054"
+        type="application/octet-stream"
+        sparkle:edSignature="uC4DyDmyyDfHImJrL6sWmaep/q5O9b2k4RHO788oWROgnHOh0vkQ1/piyRUXvJXbyaY1UyyS6Qw6FCTNH51ECw==" />
+    </item>
+    <item>
+      <title>0.3.56</title>
+      <pubDate>Tue, 08 Dec 2026 11:52:53 -0000</pubDate>
+      <sparkle:version>0.3.56</sparkle:version>
+      <sparkle:shortVersionString>0.3.56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Add a new Jobs tab in Relay Studio KH showing active, held, and recent jobs mapped to each Chrome profile and worker_id via Gateway&#x27;s enriched /api/workers/manager feed.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/relay-studio-kh/releases/download/relay-studio-0.3.56/5f2fc02cfa8f-Relay.Studio.KH_0.3.56_aarch64.dmg"
+        length="6082696"
+        type="application/octet-stream"
+        sparkle:edSignature="vBxsJ2vCUjkBY+vXRK9PIdmZeLfam0gRu04wl5uxEbEw2b9bk69mjliFcI2412gE0MPjfYHK+M/AL++8LnVQDw==" />
+    </item>
+    <item>
+      <title>0.3.55</title>
+      <pubDate>Tue, 08 Dec 2026 11:19:59 -0000</pubDate>
+      <sparkle:version>0.3.55</sparkle:version>
+      <sparkle:shortVersionString>0.3.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bundle Story Studio Extension 1.2.10 fixing Flow project rotation, New project button detection with Material icons, automatic fallback after failed rotation, and false signed-out status during Flow home navigation.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/relay-studio-kh/releases/download/relay-studio-0.3.55/c90479aa75ea-Relay.Studio.KH_0.3.55_aarch64.dmg"
+        length="6061281"
+        type="application/octet-stream"
+        sparkle:edSignature="PHtibKmXdHA4SquN0h0FKP8nkzR48aYHEukfKg3cdbLB9sbBM3iu1PtMppPO36Tbpit0Yz+wEKwlf4UdpZ+tDg==" />
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.54</title>
+      <sparkle:version>0.3.54</sparkle:version>
+      <sparkle:shortVersionString>0.3.54</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.54/4f0241bba5ca-Relay.Studio.KH_0.3.54_aarch64.dmg" sparkle:edSignature="PIuudLzbJwXGbZU9mU778wSRCQxoehcmjhp6XKBZ3XLRIcdb1yiw0jeQjl38AJ2zBrX0mHFmc+pCMmLK0rKCDg==" length="6138109" type="application/octet-stream"/>
+      <pubDate>Sun, 06 Dec 2026 17:33:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.53</title>
+      <sparkle:version>0.3.53</sparkle:version>
+      <sparkle:shortVersionString>0.3.53</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.53/4b8df7919e39-Relay.Studio.KH_0.3.53_aarch64.dmg" sparkle:edSignature="I0AhomMAKOt3e6vvJBbDJdydQfT3hSzNbc1iOLRnI0/TkqTFittGsn2Pxn13rdDl/eJtgtLHzszCqfVJxb67CA==" length="6103757" type="application/octet-stream"/>
+      <pubDate>Sun, 06 Dec 2026 06:26:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.52</title>
+      <sparkle:version>0.3.52</sparkle:version>
+      <sparkle:shortVersionString>0.3.52</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.52/5be2fb26d1d3-Relay.Studio.KH_0.3.52_aarch64.dmg" sparkle:edSignature="cdUCdBd4PWvDSuMUOlh4jsWsXDgl5EQjZ6U56UCziWYEmlmona+FX6wq63W/PvuB3EbVBSis0u+KBKMQTSelCw==" length="6036863" type="application/octet-stream"/>
+      <pubDate>Sun, 06 Dec 2026 04:25:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.51</title>
+      <sparkle:version>0.3.51</sparkle:version>
+      <sparkle:shortVersionString>0.3.51</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.51/84a0dd839a9e-Relay.Studio.KH_0.3.51_aarch64.dmg" sparkle:edSignature="4Xc9B/iXTOWBbwCyiBlkTu0DUQnUq24bQC2RYUSD1ehW7cud7o/x5wZqipa4/XKbh2IiN/g7mrmooeobMDC5Dw==" length="5976827" type="application/octet-stream"/>
+      <pubDate>Sun, 06 Dec 2026 03:10:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.50</title>
+      <sparkle:version>0.3.50</sparkle:version>
+      <sparkle:shortVersionString>0.3.50</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.50/0ea5756711da-Relay.Studio.KH_0.3.50_aarch64.dmg" sparkle:edSignature="6aJpvfV+A9BIru+vJg31Jkhm3UWeml3k6Thq1v0XNmhiJdqx2DipVRqt4MElDiWIakOKd16pufUg8JRv6BN6Aw==" length="5974161" type="application/octet-stream"/>
+      <pubDate>Sat, 05 Dec 2026 17:18:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Relay Studio KH 0.3.49</title>
+      <sparkle:version>0.3.49</sparkle:version>
+      <sparkle:shortVersionString>0.3.49</sparkle:shortVersionString>
+      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.49/26296951224a-Relay.Studio.KH_0.3.49_aarch64.dmg" sparkle:edSignature="uXxtvdiujmvCeF3B3eHxmDQP1lWDtjSmw3ajwO1aRsI7n3rQ7SPMsiBvowiJPJjfhEmWkKokZq0bilh3IIS5Dg==" length="5973217" type="application/octet-stream"/>
+      <pubDate>Sat, 05 Dec 2026 15:47:59 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
