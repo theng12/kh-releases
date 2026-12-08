@@ -120,15 +120,15 @@
     {
       "blurb" : "Keeps browser accounts signed in and paired with Gateway.",
       "bundle_id" : "kh.relay.desktop",
-      "bytes" : 6138109,
+      "bytes" : 6061281,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/0.3.54\/4f0241bba5ca-Relay.Studio.KH_0.3.54_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/relay-studio-kh\/releases\/download\/relay-studio-0.3.55\/c90479aa75ea-Relay.Studio.KH_0.3.55_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/67380f6a4369-icon.png",
       "id" : "relay-studio",
       "min_macos" : "10.13",
       "name" : "Relay Studio KH",
-      "sha256" : "4f0241bba5ca4f29d7cf76e74d670bcfb3c3d1d8281331f7cf0f4854f0ecc48f",
-      "version" : "0.3.54"
+      "sha256" : "c90479aa75ea23e499613f35eaae2c470ef79158836dcde1e6dd9512596a99c2",
+      "version" : "0.3.55"
     },
     {
       "blurb" : "Keep your drives, NAS shares and archives mounted and tidy.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-08T11:10:57.371Z",
+  "generated_at" : "2026-12-08T11:25:36.751Z",
   "schema" : 1
 }
