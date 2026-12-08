@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>File Studio KH</title>
+    <link>https://theng12.github.io/file-studio-kh/appcast.xml</link>
+    <description>File Studio KH updates</description>
+    <language>en</language>
+    <item>
+      <title>Version 0.6.8</title>
+      <pubDate>Wed, 25 Nov 2026 15:14:04 GMT</pubDate>
+      <sparkle:version>0.6.8</sparkle:version>
+      <sparkle:shortVersionString>0.6.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Changed
+• **Up-to-date update engine.** The bundled Sparkle shim library was replaced with the current pinned
+  build and the recorded checksum now matches the file shipped. No behaviour changes in the app.
+
+
+Fixed
+• **Build and gate scripts find Homebrew tools.** They now put `/opt/homebrew/bin` on the path, so a
+  non-interactive shell no longer falls back to the system Python or misses `pkg-config`.
+• **A build no longer trips over a killed run's leftover mount.** If an earlier build was killed while
+  its disk image was attached, the DMG is detached before the new one is written.</pre>]]></description>
+      <enclosure url="https://github.com/theng12/kh-releases/releases/download/file-studio-0.6.8/File.Studio.KH-0.6.8-arm64.dmg"
+                 length="145093829" type="application/octet-stream" sparkle:edSignature="oNAA0QmA/G5g1ZGTAH5USKYHKVVtvwEzVk5ThueWgeCWhndX5chafp9q3q34B8g6MnnSoBmxBh3iB+8EGvLxAg=="/>
+    </item>
+  </channel>
+</rss>
