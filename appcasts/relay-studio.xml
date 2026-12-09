@@ -7,16 +7,16 @@
     <language>en</language>
     <item>
       <title>0.3.65</title>
-      <pubDate>Wed, 09 Dec 2026 17:17:09 -0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 17:29:47 -0000</pubDate>
       <sparkle:version>0.3.65</sparkle:version>
       <sparkle:shortVersionString>0.3.65</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bundles Story Studio Extension 1.2.16 and hardens extension upgrades, CDP pipe/session cleanup, auto-heal state transitions, and clock-skew tolerance.</p>]]></description>
+      <description><![CDATA[<p>Bundles Story Studio Extension 1.2.16 and hardens DevTools pipe setup, EINTR retries, stale extension cleanup, SW verification, idle-profile recovery, clock-skew tolerance, and settings seeding.</p>]]></description>
       <enclosure
         url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.65/e13239b1803a-Relay.Studio.KH_0.3.65_aarch64.dmg"
         length="6208236"
         type="application/octet-stream"
-        sparkle:edSignature="gCPv9uPY4318USExbXHwHGHapQBmg2Bda9z9+rTAK22AOxkyJWMBNsXvNCyuEdrIThLkgLKQ1nyLv9BGFm6XBg==" />
+        sparkle:edSignature="LwmGoqnkYeyvbMW0e2SWqphPGe1s/rDYe4rJDSGr5RoHU/vVVn/465sivvF5C7MyKleb+RbXNsE0hyxDaSxlDA==" />
     </item>
     <item>
       <title>0.3.64</title>
