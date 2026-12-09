@@ -6,6 +6,19 @@
     <description>Relay Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.3.63</title>
+      <pubDate>Wed, 09 Dec 2026 14:53:00 -0000</pubDate>
+      <sparkle:version>0.3.63</sparkle:version>
+      <sparkle:shortVersionString>0.3.63</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bundles Story Studio Extension 1.2.15 with Nano Banana 3 support, retired Flow model cleanup, and live HTrJv model catalog discovery.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.63/eb10b07284da-Relay.Studio.KH_0.3.63_aarch64.dmg"
+        length="6200107"
+        type="application/octet-stream"
+        sparkle:edSignature="R4vMZ5u/0OUpK2IYFI7wu0lv+vsHLr9ulmNMZGBQqVqw5y9nD600L+hdxg1fv3q21jHxqj594A7soIC0hPPyBQ==" />
+    </item>
+    <item>
       <title>0.3.62</title>
       <pubDate>Wed, 09 Dec 2026 14:25:10 -0000</pubDate>
       <sparkle:version>0.3.62</sparkle:version>
@@ -115,13 +128,6 @@
       <sparkle:shortVersionString>0.3.54</sparkle:shortVersionString>
       <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.54/4f0241bba5ca-Relay.Studio.KH_0.3.54_aarch64.dmg" sparkle:edSignature="PIuudLzbJwXGbZU9mU778wSRCQxoehcmjhp6XKBZ3XLRIcdb1yiw0jeQjl38AJ2zBrX0mHFmc+pCMmLK0rKCDg==" length="6138109" type="application/octet-stream"/>
       <pubDate>Sun, 06 Dec 2026 17:33:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Relay Studio KH 0.3.53</title>
-      <sparkle:version>0.3.53</sparkle:version>
-      <sparkle:shortVersionString>0.3.53</sparkle:shortVersionString>
-      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.53/4b8df7919e39-Relay.Studio.KH_0.3.53_aarch64.dmg" sparkle:edSignature="I0AhomMAKOt3e6vvJBbDJdydQfT3hSzNbc1iOLRnI0/TkqTFittGsn2Pxn13rdDl/eJtgtLHzszCqfVJxb67CA==" length="6103757" type="application/octet-stream"/>
-      <pubDate>Sun, 06 Dec 2026 06:26:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
