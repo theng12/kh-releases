@@ -7,9 +7,22 @@
      xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Gateway Studio KH</title>
-    <link>https://theng12.github.io/gateway-studio-kh/appcast.xml</link>
+    <link>https://theng12.github.io/kh-releases/appcasts/gateway.xml</link>
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
+    <item>
+      <title>0.2.344</title>
+      <pubDate>Wed, 09 Dec 2026 12:16:07 -0000</pubDate>
+      <sparkle:version>0.2.344</sparkle:version>
+      <sparkle:shortVersionString>0.2.344</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Gateway Studio KH 0.2.344 points Sparkle SUFeedURL and appcast metadata directly at https://theng12.github.io/kh-releases/appcasts/gateway.xml so self-updates and end-to-end release verification work with private source repositories.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.344/0752456da5f1-Gateway.Studio.KH-0.2.344-64bfc31d-202612091214.dmg"
+        length="66560496"
+        type="application/octet-stream"
+        sparkle:edSignature="0+FjRgKAHlE59sZ+0w8QoOK4dF6ZOVoEXybJVAn+5pkrBP/49PVNXtoeMgDm/Wl/rcHhNtC0XTliATHq1XLnAg==" />
+    </item>
     <item>
       <title>0.2.343</title>
       <pubDate>Wed, 09 Dec 2026 11:51:09 -0000</pubDate>
@@ -122,15 +135,6 @@
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description><![CDATA[- **Definite Flow Terminal Status Failures (`status 4`) & Extension Hold/Run Ceilings:** Treats Flow terminal failure statuses (`Flow video|image generation failed (status N)` for `N` outside `2` or `3`) as non-ambiguous failures even when reported with `ambiguous: true`, preventing false account holds and `WORKER_OFFLINE` cascades; caps active extension runs at `max_run_seconds()` (`2x` worker lease) even when progress heartbeats continue; expires `chrome_extension` holds at `extension_hold_ceiling_s()` (`720 s` default) instead of waiting 4 h 2 min; clears in-memory worker holds and account reservations on expiry and wedged extension-run cleanup.]]></description>
       <enclosure url="https://github.com/theng12/gateway-studio-kh/releases/download/0.2.335/fa3f1e14fa30-Gateway.Studio.KH-0.2.335-9bcec80b-202612071022.dmg" length="68793072" type="application/octet-stream" sparkle:edSignature="RlQ12306nITFom/qqGiIqyr2va5xwrlCWH5c2RSEVgotHhWkx1J5OPvSS88tfXK4DZ1rAJRm1qgG1LotpM3OAQ==" />
-    </item>
-    <item>
-      <title>Version 0.2.334</title>
-      <pubDate>Mon, 07 Dec 2026 07:56:50 +0000</pubDate>
-      <sparkle:version>0.2.334</sparkle:version>
-      <sparkle:shortVersionString>0.2.334</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[- **Paid Worker Deferral & Free Flow Image Allowance:** Fixes the paid-worker deferral deadlock when free workers are exhausted or cooling down, allows zero-credit Flow images through paid cooldown windows, and supports daily free allowance on paid workers.]]></description>
-      <enclosure url="https://github.com/theng12/gateway-studio-kh/releases/download/0.2.334/2bbe637236f5-Gateway.Studio.KH-0.2.334-48214494-202612070755.dmg" length="63978841" type="application/octet-stream" sparkle:edSignature="au01S7zqf4Ylk+AYvCxwY/TWcEH76ZFwYZDYwcCVwPFILyUw9UG6MkjtOmQ8ZGsHS/yiCj9q0+GWaa6wwpe4Ag==" />
     </item>
   </channel>
 </rss>
