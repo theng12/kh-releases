@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.342</title>
+      <pubDate>Wed, 09 Dec 2026 11:07:51 -0000</pubDate>
+      <sparkle:version>0.2.342</sparkle:version>
+      <sparkle:shortVersionString>0.2.342</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Gateway Studio KH 0.2.342 releases unspent per-account credit reservations immediately when an attempt fails synchronously before upstream acceptance with no alternative ready worker, preventing deferred paid video retries such as veo_3_1_i2v_lite from failing /claim with ACCOUNT_CLAIM_REFUSED: JOB_ALREADY_BOUND. It also prevents JOB_ALREADY_BOUND, JOB_NOT_CLAIMABLE, and JOB_NOT_FOUND from poisoning healthy workers with needsReseed or blocking later jobs, clears unowned/error-7 checkpoints safely, and ignores mid-turn, cooling, exhausted, or busy workers during unclaimed-offer telemetry.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.342/5c3bb870f8b3-Gateway.Studio.KH-0.2.342-3fe32467-202612091105.dmg"
+        length="66973585"
+        type="application/octet-stream"
+        sparkle:edSignature="+Y7QAB3ahKbjqA7PWCgT2cA0+3BItk18GOUrIPWa0eaTWZItlW+WV1WFc4Vsq1GVuzkGMLHJ1lvwgk47n3jkBg==" />
+    </item>
+    <item>
       <title>0.2.341</title>
       <pubDate>Tue, 08 Dec 2026 17:53:22 -0000</pubDate>
       <sparkle:version>0.2.341</sparkle:version>
@@ -18,7 +31,7 @@
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Gateway Studio KH 0.2.341 adds Flow Veo 3.1 - Lite single-frame Image-to-Video (story-studio-video::veo_3_1_i2v_lite) in extension_video_models.json, synced with Story Studio Extension 1.2.12 (fixed 8s on Free and Pro tiers, 16:9 and 9:16 at 720p, single starting frame via Flow eb1hJf, 10 credits flat per clip on Free and Pro tiers).</p>]]></description>
       <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.341/0d3fd4fbb385-Gateway.Studio.KH-0.2.341-e066854e-202612081748.dmg"
+        url="https://github.com/theng12/gateway-studio-kh/releases/download/gateway-0.2.341/0d3fd4fbb385-Gateway.Studio.KH-0.2.341-e066854e-202612081748.dmg"
         length="67460517"
         type="application/octet-stream"
         sparkle:edSignature="36UTiabCDMUCWS0V32zlY6JtB/lxRormB9Nt9fWf8o3/nefbcPy+0EPILCCtH6wYU0cY84q2l0+aB0cP+r6jBA==" />
@@ -114,16 +127,6 @@
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
       <description><![CDATA[- **Non-ambiguous Flow `error 7` Failover & Same-Machine Stagger:** Requeues definite Google Flow `error 7` (`ogiZ0b`) rejections onto another healthy worker via `fail_and_requeue_on_rejection()` while incrementing the failing worker's circuit breaker without marking its quota exhausted, and enforces a configurable `4.0 s` (`GATEWAY_MACHINE_FLOW_STAGGER_SECONDS`) stagger between Flow job claims from workers sharing a `machine_id`.]]></description>
       <enclosure url="https://github.com/theng12/gateway-studio-kh/releases/download/0.2.333/4c6f0f120987-Gateway.Studio.KH-0.2.333-0018cac1-202612061733.dmg" length="66305905" type="application/octet-stream" sparkle:edSignature="4qnTTOQMRNj76xGL+oPekeis7Wbtzy+OH/O1JezeW6J3FviuUe5/fFbVn8uXJ69K2bLA/xgMj73J5JVK2nObAQ==" />
-    </item>
-    <item>
-      <title>Version 0.2.332</title>
-      <pubDate>Sun, 06 Dec 2026 08:28:57 +0000</pubDate>
-      <sparkle:version>0.2.332</sparkle:version>
-      <sparkle:shortVersionString>0.2.332</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[- **Direct Hub Pull (`Standalone + Fleet`) & Starvation Guard:** Supports direct worker claiming in `claim_pool.py` (with `GET/PUT /admin/api/fleet/claim-pool`, auto-enable on Hub enrollment, and a Fleet Claim Pool toggle), preferring warm `resident_models` while letting jobs waiting `>= 300 s` bypass resident affinity so cold-model jobs never starve.
-- **One-Paste Hub Join, Auto-Rebind, Hub Alerts, Auto Catalog Sync & Unified Mac Health:** Accepts Hub Connect Bundles, mints reusable 24 h `gwc_...` Controller Join Codes, accepts controller `/rebind` heartbeats, fires webhook alerts on Hub offline/recovered/studio-stuck transitions, auto-syncs `catalog_revision` changes, and adds the **Unified Mac Health** panel.]]></description>
-      <enclosure url="https://github.com/theng12/gateway-studio-kh/releases/download/0.2.332/65c07afdb952-Gateway.Studio.KH-0.2.332-08d88f4f-202612060828.dmg" length="64028209" type="application/octet-stream" sparkle:edSignature="Tqts9cu+ohLLSMPwcCRvCasGI2owSQSy7HGRlBP7JSkbhveK3+UlbQMTMEUO9Vez+pXXe5E2Dc06wMSoa9jDBA==" />
     </item>
   </channel>
 </rss>
