@@ -6,6 +6,19 @@
     <description>Relay Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.3.62</title>
+      <pubDate>Wed, 09 Dec 2026 14:25:10 -0000</pubDate>
+      <sparkle:version>0.3.62</sparkle:version>
+      <sparkle:shortVersionString>0.3.62</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Stop treating panel.html seeding fallback as a verified service worker in Relay auto-heal so lifecycle logs and unverified_seeding accurately surface stalled extension service workers.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.62/406b81546a12-Relay.Studio.KH_0.3.62_aarch64.dmg"
+        length="6193002"
+        type="application/octet-stream"
+        sparkle:edSignature="cdYIYzXrIOdxZzwSKPYRhJY0w5dUXbEBtfO+xDxHitY7A+3Jyv/F2dMeAxWTe6VD61VLfEAQ7kejNdzeIr4gBg==" />
+    </item>
+    <item>
       <title>0.3.61</title>
       <pubDate>Wed, 09 Dec 2026 12:24:40 -0000</pubDate>
       <sparkle:version>0.3.61</sparkle:version>
@@ -109,13 +122,6 @@
       <sparkle:shortVersionString>0.3.53</sparkle:shortVersionString>
       <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.53/4b8df7919e39-Relay.Studio.KH_0.3.53_aarch64.dmg" sparkle:edSignature="I0AhomMAKOt3e6vvJBbDJdydQfT3hSzNbc1iOLRnI0/TkqTFittGsn2Pxn13rdDl/eJtgtLHzszCqfVJxb67CA==" length="6103757" type="application/octet-stream"/>
       <pubDate>Sun, 06 Dec 2026 06:26:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Relay Studio KH 0.3.52</title>
-      <sparkle:version>0.3.52</sparkle:version>
-      <sparkle:shortVersionString>0.3.52</sparkle:shortVersionString>
-      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.52/5be2fb26d1d3-Relay.Studio.KH_0.3.52_aarch64.dmg" sparkle:edSignature="cdUCdBd4PWvDSuMUOlh4jsWsXDgl5EQjZ6U56UCziWYEmlmona+FX6wq63W/PvuB3EbVBSis0u+KBKMQTSelCw==" length="6036863" type="application/octet-stream"/>
-      <pubDate>Sun, 06 Dec 2026 04:25:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
