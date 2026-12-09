@@ -6,6 +6,19 @@
     <description>Relay Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.3.65</title>
+      <pubDate>Wed, 09 Dec 2026 17:17:09 -0000</pubDate>
+      <sparkle:version>0.3.65</sparkle:version>
+      <sparkle:shortVersionString>0.3.65</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bundles Story Studio Extension 1.2.16 and hardens extension upgrades, CDP pipe/session cleanup, auto-heal state transitions, and clock-skew tolerance.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.65/e13239b1803a-Relay.Studio.KH_0.3.65_aarch64.dmg"
+        length="6208236"
+        type="application/octet-stream"
+        sparkle:edSignature="gCPv9uPY4318USExbXHwHGHapQBmg2Bda9z9+rTAK22AOxkyJWMBNsXvNCyuEdrIThLkgLKQ1nyLv9BGFm6XBg==" />
+    </item>
+    <item>
       <title>0.3.64</title>
       <pubDate>Wed, 09 Dec 2026 16:49:24 -0000</pubDate>
       <sparkle:version>0.3.64</sparkle:version>
@@ -121,19 +134,6 @@
         length="6082696"
         type="application/octet-stream"
         sparkle:edSignature="vBxsJ2vCUjkBY+vXRK9PIdmZeLfam0gRu04wl5uxEbEw2b9bk69mjliFcI2412gE0MPjfYHK+M/AL++8LnVQDw==" />
-    </item>
-    <item>
-      <title>0.3.55</title>
-      <pubDate>Tue, 08 Dec 2026 11:19:59 -0000</pubDate>
-      <sparkle:version>0.3.55</sparkle:version>
-      <sparkle:shortVersionString>0.3.55</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bundle Story Studio Extension 1.2.10 fixing Flow project rotation, New project button detection with Material icons, automatic fallback after failed rotation, and false signed-out status during Flow home navigation.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/relay-studio-kh/releases/download/relay-studio-0.3.55/c90479aa75ea-Relay.Studio.KH_0.3.55_aarch64.dmg"
-        length="6061281"
-        type="application/octet-stream"
-        sparkle:edSignature="PHtibKmXdHA4SquN0h0FKP8nkzR48aYHEukfKg3cdbLB9sbBM3iu1PtMppPO36Tbpit0Yz+wEKwlf4UdpZ+tDg==" />
     </item>
   </channel>
 </rss>
