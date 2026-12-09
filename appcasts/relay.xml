@@ -6,6 +6,19 @@
     <description>Relay Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.3.60</title>
+      <pubDate>Wed, 09 Dec 2026 12:00:57 -0000</pubDate>
+      <sparkle:version>0.3.60</sparkle:version>
+      <sparkle:shortVersionString>0.3.60</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Relay Studio KH 0.3.60 bundles Story Studio Extension 1.2.14, raising Google Flow Omni reference limits (Omni 1.2 Flash to 10 references, Omni 1.1 Flash to 7), adding Veo 3.1 - Lite (Ingredients, veo_3_1_r2v_lite) with up to 3 reference images alongside single-frame veo_3_1_i2v_lite, and making the panel attachment counter model- and sub-mode-aware.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.60/ecf2f92e9dc9-Relay.Studio.KH_0.3.60_aarch64.dmg"
+        length="6192458"
+        type="application/octet-stream"
+        sparkle:edSignature="zEfCfifjJ4axPgnl/McDcLAbvuGK9MgGiyfu267ZXtCA98hY4GXcuU1vbeacHcfiaOXl5gC882BUqo+Zi/XRDA==" />
+    </item>
+    <item>
       <title>0.3.59</title>
       <pubDate>Wed, 09 Dec 2026 11:23:07 -0000</pubDate>
       <sparkle:version>0.3.59</sparkle:version>
@@ -97,13 +110,6 @@
       <sparkle:shortVersionString>0.3.51</sparkle:shortVersionString>
       <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.51/84a0dd839a9e-Relay.Studio.KH_0.3.51_aarch64.dmg" sparkle:edSignature="4Xc9B/iXTOWBbwCyiBlkTu0DUQnUq24bQC2RYUSD1ehW7cud7o/x5wZqipa4/XKbh2IiN/g7mrmooeobMDC5Dw==" length="5976827" type="application/octet-stream"/>
       <pubDate>Sun, 06 Dec 2026 03:10:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Relay Studio KH 0.3.50</title>
-      <sparkle:version>0.3.50</sparkle:version>
-      <sparkle:shortVersionString>0.3.50</sparkle:shortVersionString>
-      <enclosure url="https://github.com/theng12/relay-studio-kh/releases/download/0.3.50/0ea5756711da-Relay.Studio.KH_0.3.50_aarch64.dmg" sparkle:edSignature="6aJpvfV+A9BIru+vJg31Jkhm3UWeml3k6Thq1v0XNmhiJdqx2DipVRqt4MElDiWIakOKd16pufUg8JRv6BN6Aw==" length="5974161" type="application/octet-stream"/>
-      <pubDate>Sat, 05 Dec 2026 17:18:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
