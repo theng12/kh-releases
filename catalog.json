@@ -107,15 +107,15 @@
     {
       "blurb" : "Print from any device to a USB-only printer",
       "bundle_id" : "com.theng12.printerstudio",
-      "bytes" : 4696382,
+      "bytes" : 4751048,
       "category" : "utility",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/printer-studio-1.0.49\/3399ddb26e7c-Printer.Studio.KH-1.0.49.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/printer-studio-1.0.50\/bdc79794aca6-Printer.Studio.KH-1.0.50.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/718d3fb078fb-icon.png",
       "id" : "printer-studio",
       "min_macos" : "13.0",
       "name" : "Printer Studio KH",
-      "sha256" : "3399ddb26e7cf5fe5be5d3948597811326d2dad5ae8a3833649aa2c52e5d6dc7",
-      "version" : "1.0.49"
+      "sha256" : "bdc79794aca65cdf1b54167e93bcb0d14374cdfd46facb85486e7626197086c7",
+      "version" : "1.0.50"
     },
     {
       "blurb" : "Keeps browser accounts signed in and paired with Gateway.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-09T17:42:01.581Z",
+  "generated_at" : "2026-12-10T17:57:52.637Z",
   "schema" : 1
 }
