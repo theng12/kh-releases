@@ -3,17 +3,29 @@
      published DMG bytes (sign_update) — never by hand. An empty channel is honest: it says
      there is nothing to update to, not that an unsigned item exists.
 
-     Served as a release asset of this repo, not from Pages: a branch-source Pages build runs as
-     a hosted workflow, and this repo's Actions is disabled (issue 20261124-51). SUFeedURL names
-     https://github.com/theng12/business-studio-kh/releases/latest/download/appcast.xml, so every
-     release must upload this file beside its DMG (issue 20261124-52) — latest moves. -->
+     Served from the central kh-releases Pages feed (appcasts/business-studio.xml), which the
+     release pass rewrites and publishes from the exact DMG bytes. SUFeedURL names the same URL,
+     so the installed app and this file can never point at different feeds. -->
 <rss version="2.0"
      xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Business Studio KH</title>
-    <link>https://github.com/theng12/business-studio-kh/releases/latest/download/appcast.xml</link>
+    <link>https://theng12.github.io/kh-releases/appcasts/business-studio.xml</link>
     <description>The newest Business Studio KH for Macs that already have it.</description>
     <language>en</language>
+    <item>
+      <title>0.1.134</title>
+      <pubDate>Fri, 11 Dec 2026 07:38:01 -0000</pubDate>
+      <sparkle:version>0.1.134</sparkle:version>
+      <sparkle:shortVersionString>0.1.134</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Adds a mixed-load Container Planner to Cost &amp; Pricing Studio: several SKUs in one or more containers, limited by both CBM and payload kg, with true per-container cost, empty-space freight, extra-units-fit and Plan A/B comparison. Planner lines can send a product and its landed unit cost straight to the single-product Calculator. Product logistics now separates gross outer-carton size and gross carton weight (used for CBM and payload) from net item size and net weight, with derived carton CBM shown in product detail.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.134/199c17cd0c83-Business.Studio.KH-0.1.134.dmg"
+        length="256858095"
+        type="application/octet-stream"
+        sparkle:edSignature="Xl9OIuZW+ckXKT60vbrtZJ+y/6CAbVXIgN3aHhTp79ylACR8hqx03UJEyTr3z0zWYeUclY5h2Adgdba2bUYTDg==" />
+    </item>
   </channel>
 </rss>
