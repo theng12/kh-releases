@@ -6,6 +6,19 @@
     <description>Hub Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.6.277</title>
+      <pubDate>Sat, 12 Dec 2026 15:20:17 -0000</pubDate>
+      <sparkle:version>0.6.277</sparkle:version>
+      <sparkle:shortVersionString>0.6.277</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hub Studio KH 0.6.277 downloads, verifies, caches, and locally stages Gateway voice references and image/video reference images for Claim Pool jobs, fixing remote TTS cloning and Reference-to-Image / Image-to-Video execution.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.277/bf161247693a-Hub.Studio.KH-0.6.277.dmg"
+        length="1484917760"
+        type="application/octet-stream"
+        sparkle:edSignature="iHWjU/s0wgjQO8OkcFQrNMLMA+Q12a6taOvJELCzKSjMPbAhMEYi3V3r5M71wOZbB3maa5PRCTHnpml4uqw2Dw==" />
+    </item>
+    <item>
       <title>0.6.276</title>
       <pubDate>Sat, 12 Dec 2026 10:31:00 -0000</pubDate>
       <sparkle:version>0.6.276</sparkle:version>
@@ -58,6 +71,5 @@
   <item><title>0.6.268</title><pubDate>Sun, 06 Dec 2026 08:49:32 +0000</pubDate><sparkle:version>0.6.268</sparkle:version><sparkle:shortVersionString>0.6.268</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.268/4e87748c20c5-Hub.Studio.KH-0.6.268.dmg" length="1484900352" type="application/octet-stream" sparkle:version="0.6.268" sparkle:shortVersionString="0.6.268" sparkle:edSignature="doDB9JFXY7LeW5G7UInJKtxoE19i+q28/yID0JZGw2Ro+4cM+ioVU8yY2QftsMP3WEMXKkgXKPPM/mrEKp5KBQ==" /></item>
 <item><title>0.6.267</title><pubDate>Sat, 05 Dec 2026 16:14:09 +0000</pubDate><sparkle:version>0.6.267</sparkle:version><sparkle:shortVersionString>0.6.267</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.267/baeeca743598-Hub.Studio.KH-0.6.267.dmg" length="1485019648" type="application/octet-stream" sparkle:version="0.6.267" sparkle:shortVersionString="0.6.267" sparkle:edSignature="zAfRXWXf/aCpTYKnLhc8agrtCrRFj5FAe/p6VMZKGTaFeQ9k51FIkM/6EKhlIdKFQWiRx9b8n/TheHcmJ5mpDw==" /></item>
 <item><title>0.6.266</title><pubDate>Fri, 04 Dec 2026 11:06:07 +0000</pubDate><sparkle:version>0.6.266</sparkle:version><sparkle:shortVersionString>0.6.266</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.266/648ee6e4bb00-Hub.Studio.KH-0.6.266.dmg" length="1483917824" type="application/octet-stream" sparkle:version="0.6.266" sparkle:shortVersionString="0.6.266" sparkle:edSignature="eFMqztyhptQkPnhfFtPUIOF4jv5ewaWM74NTW0I3w/INl8zpioLDf/EYGaPtKE1YPijOcsX0NLIZ49GZxrqNCg==" /></item>
-<item><title>0.6.265</title><pubDate>Wed, 02 Dec 2026 17:29:46 +0000</pubDate><sparkle:version>0.6.265</sparkle:version><sparkle:shortVersionString>0.6.265</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.265/430533c218e9-Hub.Studio.KH-0.6.265.dmg" length="1484322816" type="application/octet-stream" sparkle:version="0.6.265" sparkle:shortVersionString="0.6.265" sparkle:edSignature="rUFwh6GI96RlEwNxMu1j9aE2QqORldxWX+EjBNGU/4+CoRONH7ZWdYmMoqvwWf2TeQAPq7yNcIFGTX4KgooMCA==" /></item>
   </channel>
 </rss>
