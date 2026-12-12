@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.360</title>
+      <pubDate>Sat, 12 Dec 2026 14:53:38 -0000</pubDate>
+      <sparkle:version>0.2.360</sparkle:version>
+      <sparkle:shortVersionString>0.2.360</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Gateway Studio KH 0.2.360 delivers voice references and staged image/video references over the Claim Pool, excludes upload-only transcription/upscale jobs from pull claiming, releases active leases on cancel/discard, and records execution attribution on claimed jobs.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.360/a1bc5f7a5e7b-Gateway.Studio.KH-0.2.360-64d6bcd8-202612121452.dmg"
+        length="69931190"
+        type="application/octet-stream"
+        sparkle:edSignature="+ba+7xBfu2UztLXc9IYT4y3eN+bbt3J5YQ8WODYiL3ZS9By0BB198PKegE62yWrbh+6Gb9HPPSaNGfnVbhC7Cg==" />
+    </item>
+    <item>
       <title>0.2.358</title>
       <pubDate>Sat, 12 Dec 2026 14:11:51 -0000</pubDate>
       <sparkle:version>0.2.358</sparkle:version>
@@ -126,19 +139,6 @@
         length="68274093"
         type="application/octet-stream"
         sparkle:edSignature="8gFiwRv+f2ZCUX7n7XVzJo7xq8kBgmtwb+z5O8tZYOLXLzTxBz1yn6jDJ2o4WGpzxnAbcWiKALyQwMo9FPeICw==" />
-    </item>
-    <item>
-      <title>0.2.349</title>
-      <pubDate>Fri, 11 Dec 2026 19:53:15 +0000</pubDate>
-      <sparkle:version>0.2.349</sparkle:version>
-      <sparkle:shortVersionString>0.2.349</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A text-to-image request to a Studio Hub Mac was refused before it reached the worker whenever the model had no published reference policy, so every new image model looked unavailable through Gateway. Text-to-image requests now ask for zero reference images; edit requests still enforce the published reference limit.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.349/bdeceba2f265-Gateway.Studio.KH-0.2.349-4372fa65-202612111940.dmg"
-        length="66870715"
-        type="application/octet-stream"
-        sparkle:edSignature="5VcarzA6eRdiYcMaVW/Nhs92DmZRHHp7KCvpZhqT2ZlQVTj9KpHYb+385bc2/lKY8AYtY02QY73MUIRElcNWBw==" />
     </item>
   </channel>
 </rss>
