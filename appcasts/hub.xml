@@ -2,10 +2,10 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Hub Studio KH</title>
-    <link>https://theng12.github.io/hub-studio-kh/appcast.xml</link>
+    <link>https://theng12.github.io/kh-releases/appcasts/hub.xml</link>
     <description>Hub Studio KH releases</description>
     <language>en</language>
-    <item><title>0.6.272</title><pubDate>Fri, 11 Dec 2026 19:53:06 +0000</pubDate><sparkle:version>0.6.272</sparkle:version><sparkle:shortVersionString>0.6.272</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.272/64a4f5005b64-Hub.Studio.KH-0.6.272.dmg" length="1484851200" type="application/octet-stream" sparkle:version="0.6.272" sparkle:shortVersionString="0.6.272" sparkle:edSignature="EoGxjHGX48aywsePQhnpKvi+XDe/+uD5LlN7I5+6mcjAYfg/EDBL8lcL/1ub1DBp78i9JKHOMnjYDLGOgKpUCQ==" /></item><item>
+    <item><title>0.6.273</title><pubDate>Sat, 12 Dec 2026 04:03:20 +0000</pubDate><sparkle:version>0.6.273</sparkle:version><sparkle:shortVersionString>0.6.273</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.273/a3fb48190320-Hub.Studio.KH-0.6.273.dmg" length="1484921856" type="application/octet-stream" sparkle:version="0.6.273" sparkle:shortVersionString="0.6.273" sparkle:edSignature="ThddoRZ6ThRMLhvuaF4Ya7d7GONvaGaUhWeXHvUuKo2/SQ9e5IkfGMuStx70SKtXWjtJt6ykjzb8BWlCP9iHDQ==" /></item><item><title>0.6.272</title><pubDate>Fri, 11 Dec 2026 19:53:06 +0000</pubDate><sparkle:version>0.6.272</sparkle:version><sparkle:shortVersionString>0.6.272</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.272/64a4f5005b64-Hub.Studio.KH-0.6.272.dmg" length="1484851200" type="application/octet-stream" sparkle:version="0.6.272" sparkle:shortVersionString="0.6.272" sparkle:edSignature="EoGxjHGX48aywsePQhnpKvi+XDe/+uD5LlN7I5+6mcjAYfg/EDBL8lcL/1ub1DBp78i9JKHOMnjYDLGOgKpUCQ==" /></item><item>
       <title>0.6.271</title>
       <pubDate>Fri, 11 Dec 2026 08:59:28 -0000</pubDate>
       <sparkle:version>0.6.271</sparkle:version>
