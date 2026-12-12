@@ -6,6 +6,19 @@
     <description>Hub Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.6.278</title>
+      <pubDate>Sat, 12 Dec 2026 16:10:39 -0000</pubDate>
+      <sparkle:version>0.6.278</sparkle:version>
+      <sparkle:shortVersionString>0.6.278</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Default image swap allowance is now 2.0 GB across all Macs, with a live Image swap allowance control in Hub Settings and Gateway fleet mass-update support.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.278/572eaf0b0c4d-Hub.Studio.KH-0.6.278.dmg"
+        length="1484893696"
+        type="application/octet-stream"
+        sparkle:edSignature="K3oIIzXyNURpR6jrWUGJVnfrhWPcf1GyARN312wUBPm5PCvifGL4nxYilnF27/n1yqhXGUlkAgFf/otxSe/PBA==" />
+    </item>
+    <item>
       <title>0.6.277</title>
       <pubDate>Sat, 12 Dec 2026 15:20:17 -0000</pubDate>
       <sparkle:version>0.6.277</sparkle:version>
@@ -70,6 +83,5 @@
     </item>
   <item><title>0.6.268</title><pubDate>Sun, 06 Dec 2026 08:49:32 +0000</pubDate><sparkle:version>0.6.268</sparkle:version><sparkle:shortVersionString>0.6.268</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.268/4e87748c20c5-Hub.Studio.KH-0.6.268.dmg" length="1484900352" type="application/octet-stream" sparkle:version="0.6.268" sparkle:shortVersionString="0.6.268" sparkle:edSignature="doDB9JFXY7LeW5G7UInJKtxoE19i+q28/yID0JZGw2Ro+4cM+ioVU8yY2QftsMP3WEMXKkgXKPPM/mrEKp5KBQ==" /></item>
 <item><title>0.6.267</title><pubDate>Sat, 05 Dec 2026 16:14:09 +0000</pubDate><sparkle:version>0.6.267</sparkle:version><sparkle:shortVersionString>0.6.267</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.267/baeeca743598-Hub.Studio.KH-0.6.267.dmg" length="1485019648" type="application/octet-stream" sparkle:version="0.6.267" sparkle:shortVersionString="0.6.267" sparkle:edSignature="zAfRXWXf/aCpTYKnLhc8agrtCrRFj5FAe/p6VMZKGTaFeQ9k51FIkM/6EKhlIdKFQWiRx9b8n/TheHcmJ5mpDw==" /></item>
-<item><title>0.6.266</title><pubDate>Fri, 04 Dec 2026 11:06:07 +0000</pubDate><sparkle:version>0.6.266</sparkle:version><sparkle:shortVersionString>0.6.266</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.266/648ee6e4bb00-Hub.Studio.KH-0.6.266.dmg" length="1483917824" type="application/octet-stream" sparkle:version="0.6.266" sparkle:shortVersionString="0.6.266" sparkle:edSignature="eFMqztyhptQkPnhfFtPUIOF4jv5ewaWM74NTW0I3w/INl8zpioLDf/EYGaPtKE1YPijOcsX0NLIZ49GZxrqNCg==" /></item>
   </channel>
 </rss>
