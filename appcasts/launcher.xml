@@ -10,6 +10,19 @@
     <description>Studio Launcher KH releases</description>
     <language>en</language>
     <item>
+      <title>0.1.94</title>
+      <pubDate>Sat, 12 Dec 2026 11:47:31 -0000</pubDate>
+      <sparkle:version>0.1.94</sparkle:version>
+      <sparkle:shortVersionString>0.1.94</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Studio Launcher KH 0.1.94 speeds up SSD updates (&quot;1 - Install and update everything&quot;) by streaming multi-GB DMGs in a single pass, skipping redundant decompression verification on SHA-verified images, and checking running or already-verified apps before copying. The update window and terminal script now also display live copying, installation, and verification progress.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/launcher-0.1.94/65f15a7d590f-Studio-Launcher-KH-0.1.94.dmg"
+        length="9749681"
+        type="application/octet-stream"
+        sparkle:edSignature="0ULxYiIm0odXCVb4Ozz8QgBqAU/IijOluAUnWP5XnWpH2Y2JuHC0pnSDf+IOpPg4x7NApgMvDG060D39a9qMBQ==" />
+    </item>
+    <item>
       <title>0.1.93</title>
       <pubDate>Tue, 08 Dec 2026 19:01:28 -0000</pubDate>
       <sparkle:version>0.1.93</sparkle:version>
@@ -30,6 +43,5 @@
     <item><title>Studio Launcher KH 0.1.87</title><pubDate>Wed, 25 Nov 2026 17:04:13 GMT</pubDate><sparkle:version>0.1.87</sparkle:version><sparkle:shortVersionString>0.1.87</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/update-studio-kh/releases/download/0.1.87/a7199ad26fcb-Studio-Launcher-KH-0.1.87.dmg" length="9071868" type="application/octet-stream" sparkle:version="0.1.87" sparkle:shortVersionString="0.1.87" sparkle:edSignature="sAkpbFULyGq3zI95w5i7eBrrE3GCnMxCu6yF4w5ZlUDLu87Lr+do5QWj8kpGaMBffOmw2E9UkwRRlzxS8NWqCA==" /></item>
     <item><title>Studio Launcher KH 0.1.86</title><pubDate>Wed, 25 Nov 2026 15:50:39 GMT</pubDate><sparkle:version>0.1.86</sparkle:version><sparkle:shortVersionString>0.1.86</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/update-studio-kh/releases/download/0.1.86/90be3e5d95d4-Studio-Launcher-KH-0.1.86.dmg" length="9053137" type="application/octet-stream" sparkle:version="0.1.86" sparkle:shortVersionString="0.1.86" sparkle:edSignature="KANtkc6e1ASwDkI5tejynljNJEyPeVE3lcPzq4KmigCo2mmgNwWIktzGAlX6te1wtfBbiLlXR6Rb79Q2tCiDBQ==" /></item>
     <item><title>Studio Launcher KH 0.1.85</title><pubDate>Wed, 25 Nov 2026 12:10:40 GMT</pubDate><sparkle:version>0.1.85</sparkle:version><sparkle:shortVersionString>0.1.85</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/update-studio-kh/releases/download/0.1.85/8aaebb0a011c-Studio-Launcher-KH-0.1.85.dmg" length="9060169" type="application/octet-stream" sparkle:version="0.1.85" sparkle:shortVersionString="0.1.85" sparkle:edSignature="etvJsTokKNaUz3UxakWnij1hGbyUf8YwiAdavooX2VmPI0R84tTD0/5XB7RA1ra6M+YWv//xDvnkfcceUQh2CA==" /></item>
-    <item><title>Studio Launcher KH 0.1.84</title><pubDate>Wed, 25 Nov 2026 08:49:37 GMT</pubDate><sparkle:version>0.1.84</sparkle:version><sparkle:shortVersionString>0.1.84</sparkle:shortVersionString><sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/update-studio-kh/releases/download/0.1.84/9e4bdd1a1b23-Studio-Launcher-KH-0.1.84.dmg" length="9040107" type="application/octet-stream" sparkle:version="0.1.84" sparkle:shortVersionString="0.1.84" sparkle:edSignature="HtvSpgatzlwB3ESRvxnXakqYB3hphoeF4wk3Gwv4NKx41dFAITQvg8L1PaRmiH0jPSMKJ9iq2jqNMO3rhWV+BQ==" /></item>
   </channel>
 </rss>
