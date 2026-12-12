@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.356</title>
+      <pubDate>Sat, 12 Dec 2026 10:56:02 -0000</pubDate>
+      <sparkle:version>0.2.356</sparkle:version>
+      <sparkle:shortVersionString>0.2.356</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Added clean-room Multi-Speaker Conversational Dialogue (/v1/audio/dialogue and Create -&gt; Dialogue) distributed across the Claim Pool fleet with per-turn caching and loudness matching, plus /v1/agent-guide and /llms.txt for AI agents.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.356/b045be2cc7c2-Gateway.Studio.KH-0.2.353-b1b15cc7-202612120932.dmg"
+        length="67480886"
+        type="application/octet-stream"
+        sparkle:edSignature="E4jiKzXqGVre+q8+F9RnAg2hUh9DkvRQc1peh2wOR9b0R3wyMbYBJJd7VbZUowi40J8QfePkr0IrxTTOsp8xDA==" />
+    </item>
+    <item>
       <title>0.2.355</title>
       <pubDate>Sat, 12 Dec 2026 10:11:41 -0000</pubDate>
       <sparkle:version>0.2.355</sparkle:version>
@@ -126,19 +139,6 @@
         length="66084664"
         type="application/octet-stream"
         sparkle:edSignature="g3//dyJWTDhpEeycBoQsm8PSWZ/a8BF8ebNU5v4cxGMk97Q1tSOJvSkeDcxVXjeKOu6sZK8afIOGXn87XqwuCQ==" />
-    </item>
-    <item>
-      <title>0.2.346</title>
-      <pubDate>Wed, 09 Dec 2026 15:01:00 -0000</pubDate>
-      <sparkle:version>0.2.346</sparkle:version>
-      <sparkle:shortVersionString>0.2.346</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Adds Nano Banana 3 (BELUGA_THINKING_MED) with 1k/2k resolution and thinking level controls, removes retired Omni 1.1 Flash (abra) fallback entries, and syncs Flow model catalogs.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.346/4680f9479dd2-Gateway.Studio.KH-0.2.346-a437fe57-202612091455.dmg"
-        length="67369330"
-        type="application/octet-stream"
-        sparkle:edSignature="DY3yLOMaVX5xb9+U6k7WZAkaL6V2ztADwrUuaz6xDZJQX+MFo62kwwf10f4KNRPqbqRFkwFBFnmj4uFoN3JoAQ==" />
     </item>
   </channel>
 </rss>
