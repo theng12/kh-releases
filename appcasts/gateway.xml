@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.355</title>
+      <pubDate>Sat, 12 Dec 2026 10:11:41 -0000</pubDate>
+      <sparkle:version>0.2.355</sparkle:version>
+      <sparkle:shortVersionString>0.2.355</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixed Unified Mac Health double-counting the local Mac, scaled down the oversized Fleet summary banner font, and added comfortable button and border spacing across Fleet views.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.355/b045be2cc7c2-Gateway.Studio.KH-0.2.353-b1b15cc7-202612120932.dmg"
+        length="67480886"
+        type="application/octet-stream"
+        sparkle:edSignature="5uuYp2YBhSd9JwAXkiF0UaoKeVlVQ59X60g2cO+fLO4ANDVmtaBdK9/HdOpQLIRyIr8f4QfNM5sHAxT005s3CA==" />
+    </item>
+    <item>
       <title>0.2.354</title>
       <pubDate>Sat, 12 Dec 2026 10:04:39 -0000</pubDate>
       <sparkle:version>0.2.354</sparkle:version>
@@ -126,19 +139,6 @@
         length="67369330"
         type="application/octet-stream"
         sparkle:edSignature="DY3yLOMaVX5xb9+U6k7WZAkaL6V2ztADwrUuaz6xDZJQX+MFo62kwwf10f4KNRPqbqRFkwFBFnmj4uFoN3JoAQ==" />
-    </item>
-    <item>
-      <title>0.2.345</title>
-      <pubDate>Wed, 09 Dec 2026 14:17:13 -0000</pubDate>
-      <sparkle:version>0.2.345</sparkle:version>
-      <sparkle:shortVersionString>0.2.345</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Distinguish previously-paired offline workers from never-seen workers in preflight status after Gateway restarts so paired extensions are not mislabeled Needs token.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.345/cc8ae221d0e4-Gateway.Studio.KH-0.2.345-34fd5d23-202612091415.dmg"
-        length="67246379"
-        type="application/octet-stream"
-        sparkle:edSignature="2yC7YPev+m8ROR3Io1+KwZ/EfnLoty4jpyE+srcK9EWtoH7WNspnYHpKHOtfcdts6f1AJjvNligTHUZUvYwRAg==" />
     </item>
   </channel>
 </rss>
