@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.358</title>
+      <pubDate>Sat, 12 Dec 2026 14:11:51 -0000</pubDate>
+      <sparkle:version>0.2.358</sparkle:version>
+      <sparkle:shortVersionString>0.2.358</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Chat now lets you choose how much history to send, set an estimated input budget and reply limit, and add system instructions. Settings has six tabs with Save always in view. Create, Workers, Fleet Jobs and the sidebar have clearer layouts in light and dark mode.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.358/6757485ad6d3-Gateway.Studio.KH-0.2.358-ac5e0856-202612121410.dmg"
+        length="68218006"
+        type="application/octet-stream"
+        sparkle:edSignature="JqD/vMaQ3x6/loGzBcK4GVfDipNPLpA/vZReqEdiDevCq3nyt6Lqvx3dUWETn/GD7OhYzaiQ3ZdRRNB8nVimCQ==" />
+    </item>
+    <item>
       <title>0.2.357</title>
       <pubDate>Sat, 12 Dec 2026 13:54:17 -0000</pubDate>
       <sparkle:version>0.2.357</sparkle:version>
@@ -126,19 +139,6 @@
         length="66870715"
         type="application/octet-stream"
         sparkle:edSignature="5VcarzA6eRdiYcMaVW/Nhs92DmZRHHp7KCvpZhqT2ZlQVTj9KpHYb+385bc2/lKY8AYtY02QY73MUIRElcNWBw==" />
-    </item>
-    <item>
-      <title>0.2.348</title>
-      <pubDate>Wed, 09 Dec 2026 17:36:21 -0000</pubDate>
-      <sparkle:version>0.2.348</sparkle:version>
-      <sparkle:shortVersionString>0.2.348</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Harden extension worker claim readiness, status 4 recovery and unspent reservation cleanup, clock skew tolerance, failed reservation exclusion from daily spend, preflight compatibility, and dispatch close-request clearing.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.348/9e14fcab54a6-Gateway.Studio.KH-0.2.348-d9cbf0c0-202612091729.dmg"
-        length="66426322"
-        type="application/octet-stream"
-        sparkle:edSignature="WsChPiMAXVZE32qp/4LrBygnp+HtqGepROhXauRsZ0ZVOQJzDOaqusSOHhbDxwTF3GUMWA5l8j3drSVR+r2sBg==" />
     </item>
   </channel>
 </rss>
