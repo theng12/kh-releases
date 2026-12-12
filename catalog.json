@@ -68,15 +68,15 @@
     {
       "blurb" : "Every KH Studio app, installed and kept up to date.",
       "bundle_id" : "com.khupdater.launcher",
-      "bytes" : 9720326,
+      "bytes" : 9749681,
       "category" : "system",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/launcher-0.1.93\/15e8f7ca368b-Studio-Launcher-KH-0.1.93.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/launcher-0.1.94\/65f15a7d590f-Studio-Launcher-KH-0.1.94.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/a1b2dd8452e4-icon.png",
       "id" : "launcher",
       "min_macos" : "13.0",
       "name" : "Studio Launcher KH",
-      "sha256" : "15e8f7ca368b93a598a6adc325a6a2445308dd37a662ff690a545f7a65e1c89b",
-      "version" : "0.1.93"
+      "sha256" : "65f15a7d590fafc9d295b4d5cc601b287b75f1b0d04c26beb0c51efe6e19de9a",
+      "version" : "0.1.94"
     },
     {
       "blurb" : "The media library behind your downloads, in one private window.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-12T10:58:44.968Z",
+  "generated_at" : "2026-12-12T11:49:54.519Z",
   "schema" : 1
 }
