@@ -6,6 +6,19 @@
     <description>Hub Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.6.280</title>
+      <pubDate>Sun, 13 Dec 2026 09:43:59 -0000</pubDate>
+      <sparkle:version>0.6.280</sparkle:version>
+      <sparkle:shortVersionString>0.6.280</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Linking to Gateway now automatically retires leftover child-peer rosters and resets legacy controller/node roles to standalone so dead Macs never reappear as ghosts. Live Mac Name and Machine ID edits also sync straight to Gateway immediately and on periodic check-ins.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.280/34dd53684a85-Hub.Studio.KH-0.6.280.dmg"
+        length="1484788224"
+        type="application/octet-stream"
+        sparkle:edSignature="DHsQovcTdQAjPZtMWlK2GZThC1IZsTdEuWLXoEWAwiRFo8XCBKiHOEomBKZWEBCYrebP8utSiHCGuTPR2M2XCA==" />
+    </item>
+    <item>
       <title>0.6.279</title>
       <pubDate>Sun, 13 Dec 2026 05:24:41 -0000</pubDate>
       <sparkle:version>0.6.279</sparkle:version>
@@ -94,6 +107,5 @@
       <description>&lt;p&gt;Auto-enable Direct Pull when linked to Gateway, remove manual Claim Pool toggle, show Model library &amp;amp; App data paths directly, and tuck Local API tokens into Advanced.&lt;/p&gt;</description>
       <enclosure url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.271/65a2e8e8b054-Hub.Studio.KH-0.6.271.dmg" length="1484947968" type="application/octet-stream" sparkle:edSignature="+qdVwqk4Pf3cVyJ0INyIIhOwFYJLD+BE78eWEUD1TJ1pGT+tAmUMUSjaCah7x7KJ2zeyRtwDAMjfmWtGv7aqAA==" />
     </item>
-  <item><title>0.6.268</title><pubDate>Sun, 06 Dec 2026 08:49:32 +0000</pubDate><sparkle:version>0.6.268</sparkle:version><sparkle:shortVersionString>0.6.268</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/theng12/hub-studio-kh/releases/download/0.6.268/4e87748c20c5-Hub.Studio.KH-0.6.268.dmg" length="1484900352" type="application/octet-stream" sparkle:version="0.6.268" sparkle:shortVersionString="0.6.268" sparkle:edSignature="doDB9JFXY7LeW5G7UInJKtxoE19i+q28/yID0JZGw2Ro+4cM+ioVU8yY2QftsMP3WEMXKkgXKPPM/mrEKp5KBQ==" /></item>
   </channel>
 </rss>
