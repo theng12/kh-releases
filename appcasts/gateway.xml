@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.364</title>
+      <pubDate>Sun, 13 Dec 2026 09:25:44 -0000</pubDate>
+      <sparkle:version>0.2.364</sparkle:version>
+      <sparkle:shortVersionString>0.2.364</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fleet now collapses legacy multi-node child rosters so each linked Hub Mac renders as one flat Mac, automatically pruning stale fleet_members.json ghost rows. Mac name and Machine ID renames now update the existing Gateway row in place without duplicating entries or raising conflicts.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.364/6ab6d536d68d-Gateway.Studio.KH-0.2.364-28513ee9-202612130924.dmg"
+        length="69658544"
+        type="application/octet-stream"
+        sparkle:edSignature="hiyZn/N73Xk7WiNjGCQWrKl529COoIU/7jRJ4FgJGgEzWvYqJnYhh9NLLpBtODA/Fg+Triz3iWjvx4PcrRxtBg==" />
+    </item>
+    <item>
       <title>0.2.363</title>
       <pubDate>Sun, 13 Dec 2026 05:06:12 -0000</pubDate>
       <sparkle:version>0.2.363</sparkle:version>
@@ -126,19 +139,6 @@
         length="67480886"
         type="application/octet-stream"
         sparkle:edSignature="0wx0K+8/ZkZU+kDGyh94IsfTuI7CdNjbt0DdTE5UBAntoHewmq2yyvsH3cZVjIKi5hDJLiHK5oXFUHQs0sRaBA==" />
-    </item>
-    <item>
-      <title>0.2.353</title>
-      <pubDate>Sat, 12 Dec 2026 09:42:33 -0000</pubDate>
-      <sparkle:version>0.2.353</sparkle:version>
-      <sparkle:shortVersionString>0.2.353</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Moved Unified Mac Health and More tools into a Tools popup dialog on the Fleet header, suppressed unused local Hub warnings across summary/issues/orphans on dedicated Gateway Macs, and rewrote loopback enrollment URLs to the connecting Mac&#x27;s remote IP.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.353/b045be2cc7c2-Gateway.Studio.KH-0.2.353-b1b15cc7-202612120932.dmg"
-        length="67480886"
-        type="application/octet-stream"
-        sparkle:edSignature="tp1gXJ5qyZFjVM007mhVPHWTI867nzHhQTNJ+B3r35wjctqSpUhuivjwLKv6UWPBUu2rANtPJsrF5H2qngkhAg==" />
     </item>
   </channel>
 </rss>
