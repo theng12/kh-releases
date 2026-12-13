@@ -42,15 +42,15 @@
     {
       "blurb" : "One address for every model Story Studio KH uses",
       "bundle_id" : "kh.gateway.menubar",
-      "bytes" : 64264470,
+      "bytes" : 68292287,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/gateway-0.2.366\/cf914b6dd5f6-Gateway.Studio.KH-0.2.366-2ee7bf21-202612131604.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/gateway-0.2.367\/03602caead4f-Gateway.Studio.KH-0.2.367-5155404d-202612131852.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/6448a0ee3bb3-icon.png",
       "id" : "gateway",
       "min_macos" : "12.0",
       "name" : "Gateway Studio KH",
-      "sha256" : "cf914b6dd5f6837f2dfd437fe43d3e8ed27ece879684e3217360daa2ce56eef0",
-      "version" : "0.2.366"
+      "sha256" : "03602caead4fcfd135e6dd3291f3a431836e2e8349947f4a83e3f969b9e162a7",
+      "version" : "0.2.367"
     },
     {
       "blurb" : "Runs AI models on this Mac for your other apps.",
@@ -170,6 +170,6 @@
       "version" : "0.5.4"
     }
   ],
-  "generated_at" : "2026-12-13T17:13:18.655Z",
+  "generated_at" : "2026-12-13T18:58:54.686Z",
   "schema" : 1
 }
