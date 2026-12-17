@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.368</title>
+      <pubDate>Thu, 17 Dec 2026 15:28:42 -0000</pubDate>
+      <sparkle:version>0.2.368</sparkle:version>
+      <sparkle:shortVersionString>0.2.368</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fleet video-segment rendering for html_canvas_cdp: Gateway now queues SHA-1-addressed render assets and video.render_segment jobs, tracks worker claims/leases, and serves finished seg_XXX.mp4 artifacts from any free Hub Studio Mac. Whisper placement now reads explicit ram_gb/model_fit from Hub heartbeats, removing the listed-but-unknown fit wait.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.368/ee155d1a1971-Gateway.Studio.KH-0.2.368-822b5ed2-202612171526.dmg"
+        length="70979506"
+        type="application/octet-stream"
+        sparkle:edSignature="4NWtOThcG1gIP0iXS/+ZWoezut+bbOTB2QXcvmSBMD43zwXfoDuyUhM0Tf4bN5I981Rwf9vaBOOgkafisO15Cw==" />
+    </item>
+    <item>
       <title>0.2.367</title>
       <pubDate>Sun, 13 Dec 2026 18:53:40 -0000</pubDate>
       <sparkle:version>0.2.367</sparkle:version>
@@ -126,19 +139,6 @@
         length="68218006"
         type="application/octet-stream"
         sparkle:edSignature="JqD/vMaQ3x6/loGzBcK4GVfDipNPLpA/vZReqEdiDevCq3nyt6Lqvx3dUWETn/GD7OhYzaiQ3ZdRRNB8nVimCQ==" />
-    </item>
-    <item>
-      <title>0.2.357</title>
-      <pubDate>Sat, 12 Dec 2026 13:54:17 -0000</pubDate>
-      <sparkle:version>0.2.357</sparkle:version>
-      <sparkle:shortVersionString>0.2.357</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fleet now shows the 24-hour drop count and free-space meters match their labels. All five tabs have clearer spacing, more consistent text and better layouts for narrow windows. Trash totals distinguish unreadable folders from empty ones.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.357/9c6161234bc9-Gateway.Studio.KH-0.2.357-eba73b89-202612121353.dmg"
-        length="67705351"
-        type="application/octet-stream"
-        sparkle:edSignature="LhiGowVOvqOtBMUXWGaFEFuuUziMO99OirIseLe8nbydm5QQrWc2+qfScht4Tr2P58X9MJOjIYpP09b2fAYcDw==" />
     </item>
   </channel>
 </rss>
