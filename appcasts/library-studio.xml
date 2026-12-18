@@ -6,17 +6,17 @@
     <description>Library Studio KH updates</description>
     <language>en</language>
     <item>
-      <title>0.7.43</title>
-      <pubDate>Fri, 18 Dec 2026 10:28:30 -0000</pubDate>
-      <sparkle:version>0.7.43</sparkle:version>
-      <sparkle:shortVersionString>0.7.43</sparkle:shortVersionString>
+      <title>0.7.44</title>
+      <pubDate>Fri, 18 Dec 2026 11:00:52 -0000</pubDate>
+      <sparkle:version>0.7.44</sparkle:version>
+      <sparkle:shortVersionString>0.7.44</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Standardized kh-releases appcast and lock-less signing, added macOS helper Full Disk Access status and remediation controls, hardened staged cleanup reconciliation/hold/Lidarr trackfile fallback, and fixed frontend bugs and contrast.</p>]]></description>
+      <description><![CDATA[<p>Made cleanup status non-blocking with library-side hash caching and stall bounds, sped up bulk download actions to one lookup per batch, added one-click Test connections in Settings, and added Tailscale HTTP clipboard fallback with ARIA/focus polish.</p>]]></description>
       <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/library-studio-0.7.43/da4530efb3e9-Library.Studio.KH_0.7.43_aarch64.dmg"
-        length="13094584"
+        url="https://github.com/theng12/kh-releases/releases/download/library-studio-0.7.44/79e4c91f7606-Library.Studio.KH_0.7.44_aarch64.dmg"
+        length="13118935"
         type="application/octet-stream"
-        sparkle:edSignature="yCNVo4iaJnk0kOcLXw1OHtErKc6AseA2fk2n8VnX3Rk/hC+e5YfkFjfPKrJh4Zy4EOHUHMF+dotFLSs1Vhy8AQ==" />
+        sparkle:edSignature="BuHE48dmUBspoNY4X810DwqCbl2Vq55ZpIf7jHvvTgAcSQQgy1rOj1ho5GZY6S3q7sDANVdN69W1Plmy56rNBw==" />
     </item>
   </channel>
 </rss>
