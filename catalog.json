@@ -81,15 +81,15 @@
     {
       "blurb" : "The media library behind your downloads, in one private window.",
       "bundle_id" : "app.librarystudiokh.desktop",
-      "bytes" : 13078517,
+      "bytes" : 13094584,
       "category" : "entertainment",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/library-studio-0.7.42\/b2a0c6314a9b-Library.Studio.KH_0.7.42_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/library-studio-0.7.43\/da4530efb3e9-Library.Studio.KH_0.7.43_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/a3ff7faabe4f-icon.png",
       "id" : "library-studio",
       "min_macos" : "13.0",
       "name" : "Library Studio KH",
-      "sha256" : "b2a0c6314a9b006c7e54ed00463b1aa18ca225a1b7bbd8c211af7d9cf1a38654",
-      "version" : "0.7.42"
+      "sha256" : "da4530efb3e9a28b3206c4b6dcb165cf2cee9a695d4883fb57a4503edfcce6dc",
+      "version" : "0.7.43"
     },
     {
       "blurb" : "Your whole music library on this Mac, played from one window.",
@@ -170,6 +170,6 @@
       "version" : "0.5.5"
     }
   ],
-  "generated_at" : "2026-12-18T10:32:41.798Z",
+  "generated_at" : "2026-12-18T10:37:14.123Z",
   "schema" : 1
 }
