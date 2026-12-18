@@ -29,15 +29,15 @@
     {
       "blurb" : "Scan a messy folder, preview bulk actions, and apply only what you confirm — trash, never delete.",
       "bundle_id" : "kh.filestudio.app",
-      "bytes" : 150433637,
+      "bytes" : 149835002,
       "category" : "utility",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/file-studio-0.6.9\/d9a65f97e7d5-File.Studio.KH-0.6.9-arm64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/file-studio-0.6.10\/c37acfdc03aa-File.Studio.KH-0.6.10-arm64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/2b5b71b24b31-icon.png",
       "id" : "file-studio",
       "min_macos" : "12.0",
       "name" : "File Studio KH",
-      "sha256" : "d9a65f97e7d5d197a24274bde63698f8359cb5d5db08e40a1cf5fe02fd4e0c36",
-      "version" : "0.6.9"
+      "sha256" : "c37acfdc03aaa1b4d06153cf211b30fb6be0303404fd6a8519654beeac89da22",
+      "version" : "0.6.10"
     },
     {
       "blurb" : "One address for every model Story Studio KH uses",
@@ -81,15 +81,15 @@
     {
       "blurb" : "The media library behind your downloads, in one private window.",
       "bundle_id" : "app.librarystudiokh.desktop",
-      "bytes" : 13118935,
+      "bytes" : 13117111,
       "category" : "entertainment",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/library-studio-0.7.44\/79e4c91f7606-Library.Studio.KH_0.7.44_aarch64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/library-studio-0.7.45\/3ad07fa4232d-Library.Studio.KH_0.7.45_aarch64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/a3ff7faabe4f-icon.png",
       "id" : "library-studio",
       "min_macos" : "13.0",
       "name" : "Library Studio KH",
-      "sha256" : "79e4c91f7606dbe143c58fe68805b55be7d7fe577052dcc43d5e03043297fa77",
-      "version" : "0.7.44"
+      "sha256" : "3ad07fa4232de45c5f97c44f791304a9f781266bc7ff241f95346a0e46532d08",
+      "version" : "0.7.45"
     },
     {
       "blurb" : "Your whole music library on this Mac, played from one window.",
@@ -170,6 +170,6 @@
       "version" : "0.5.6"
     }
   ],
-  "generated_at" : "2026-12-18T11:11:12.374Z",
+  "generated_at" : "2026-12-18T11:16:08.261Z",
   "schema" : 1
 }
