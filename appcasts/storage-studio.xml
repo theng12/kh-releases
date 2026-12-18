@@ -2,9 +2,22 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Storage Studio KH</title>
-    <link>https://theng12.github.io/storage-studio-kh/appcast.xml</link>
+    <link>https://theng12.github.io/kh-releases/appcasts/storage-studio.xml</link>
     <description>Storage Studio KH updates</description>
     <language>en</language>
+    <item>
+      <title>0.1.32</title>
+      <pubDate>Fri, 18 Dec 2026 10:20:33 -0000</pubDate>
+      <sparkle:version>0.1.32</sparkle:version>
+      <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Storage Studio KH 0.1.32 migrates Sparkle updates to the central kh-releases appcast and lock-less signing identity, fixes the duplicate hold-server bind on port 8646 and saved-login non-credential error masking, and fixes archive stop/free-space toast feedback and banner styling.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/storage-studio-0.1.32/99b1d3372a0c-Storage.Studio.KH-0.1.32.dmg"
+        length="5602622"
+        type="application/octet-stream"
+        sparkle:edSignature="+P0p9MMf/+J9AcGnbSgSWRZWX+94bzFpK9F+eJeiX0XFe77hmy4b6mjFgZhp3zMoZV1BlQSIb34er1IIiJ4fAQ==" />
+    </item>
     <item>
       <title>Version 0.1.31</title>
       <pubDate>Wed, 25 Nov 2026 17:20:14 +0000</pubDate>
@@ -14,7 +27,7 @@
       <description><![CDATA[<ul>
 <li><b>A share you saved in Finder connects without asking again.</b> When Storage Studio KH has no password of its own for a device, it now offers the login macOS already saved to the system before it asks you for one — so a NAS mounted once in Finder connects on its own, with nothing appearing on screen. If that saved login is refused, the row says the device needs a user name and password and opens Settings, the same as before.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/theng12/kh-releases/releases/download/storage-studio-0.1.31/Storage.Studio.KH-0.1.31.dmg"
+      <enclosure url="https://github.com/theng12/storage-studio-kh/releases/download/0.1.31/Storage.Studio.KH-0.1.31.dmg"
                  length="5604910" type="application/octet-stream" sparkle:edSignature="oNZFRLUqYhoIgO4gGkkWtSPYC2/saD2r/s4+eprh7Huao3F67NhJ0VJ0TQdq3ZZcoLrbvz3JjetjpPbcilETCw=="/>
     </item>
     <item>
