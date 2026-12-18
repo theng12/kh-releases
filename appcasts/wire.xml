@@ -6,6 +6,19 @@
     <description>Wire Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.5.6</title>
+      <pubDate>Fri, 18 Dec 2026 11:05:17 -0000</pubDate>
+      <sparkle:version>0.5.6</sparkle:version>
+      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Wire Studio KH 0.5.6 adds local media and imported Story post attachments with Telegram photo/video dispatch, real YouTube OAuth and Facebook Page target connections, Gateway AI caption drafting, and live queue filtering with published links and Sparkle updater status.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/wire-0.5.6/2bbb0b14a724-Wire.Studio.KH_0.5.6_aarch64.dmg"
+        length="6263483"
+        type="application/octet-stream"
+        sparkle:edSignature="rIY4odx1v8qBvRzH9Jdqn29ECK6eIZXTDVrT8lPE+vg7HFgq2NwzgRcTxGblAdgEk2daFIVGojFvRhD54GkQCw==" />
+    </item>
+    <item>
       <title>0.5.5</title>
       <pubDate>Fri, 18 Dec 2026 10:18:57 -0000</pubDate>
       <sparkle:version>0.5.5</sparkle:version>
