@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.4.425</title>
+      <pubDate>Sat, 19 Dec 2026 06:54:55 -0000</pubDate>
+      <sparkle:version>1.4.425</sparkle:version>
+      <sparkle:shortVersionString>1.4.425</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Adds Storybook-native Dashboard with episode readiness matrix, legacy EP01 fallback, Season Bible editor, AI Episode Pitcher, 4-Act Script Writer, Series State Advancement, live image asset generation, and interactive Canvas stage preview scrubber.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.4.425/9027e51111e0-Story.Studio.KH.1.4.425-arm64.dmg"
+        length="265112223"
+        type="application/octet-stream"
+        sparkle:edSignature="g5t90aq86n0IagWHa6vlsFB08lgM5qO+anK+bgVDS/qqZU4Fp7SLJlksj8XAolWpO4fTdApiON7kQH0Vk9ixCg==" />
+    </item>
+    <item>
       <title>1.4.424</title>
       <pubDate>Fri, 18 Dec 2026 17:58:32 -0000</pubDate>
       <sparkle:version>1.4.424</sparkle:version>
