@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.4.427</title>
+      <pubDate>Sat, 19 Dec 2026 11:58:12 -0000</pubDate>
+      <sparkle:version>1.4.427</sparkle:version>
+      <sparkle:shortVersionString>1.4.427</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Tabifies global Settings into a sticky 6-tab layout, restores draggable space across the macOS window header, renames Serialized Storybook cleanly without internal engine jargon, and exposes deduplicated distinct built-in Series Formulas in Create Channel.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.4.427/32259e51880e-Story.Studio.KH.1.4.427-arm64.dmg"
+        length="265122133"
+        type="application/octet-stream"
+        sparkle:edSignature="1Gl982UiEXnDVR+Uzm2sSreRFVDo+xzCXXta6BxOhJu1bSuREXlTZTdBIlfuudcZWbyo90reQTytwLanMOofBg==" />
+    </item>
+    <item>
       <title>1.4.426</title>
       <pubDate>Sat, 19 Dec 2026 10:33:34 -0000</pubDate>
       <sparkle:version>1.4.426</sparkle:version>
