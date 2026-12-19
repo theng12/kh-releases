@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.4.426</title>
+      <pubDate>Sat, 19 Dec 2026 10:33:34 -0000</pubDate>
+      <sparkle:version>1.4.426</sparkle:version>
+      <sparkle:shortVersionString>1.4.426</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Adds resumable 1-Click Production (storybook_full_pipeline), Channel Model &amp; Voice Defaults bar, structured missing-asset auto-repair, ambient SFX bed generation, YouTube chapter timestamps on Upload Center sync, and AI New-Series Bootstrap Wizard.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.4.426/b23b52cc2b8e-Story.Studio.KH.1.4.426-arm64.dmg"
+        length="265125630"
+        type="application/octet-stream"
+        sparkle:edSignature="dCsyvFQu/qEd8lEbXXnaWn5dT9h5v1lAsNJV+jt6knf1L1cjNA+p66lagHUVLyvp27kfvFZH15H+jIXzYkLtCg==" />
+    </item>
+    <item>
       <title>1.4.425</title>
       <pubDate>Sat, 19 Dec 2026 06:54:55 -0000</pubDate>
       <sparkle:version>1.4.425</sparkle:version>
