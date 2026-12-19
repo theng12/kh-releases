@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.4.428</title>
+      <pubDate>Sat, 19 Dec 2026 14:17:57 -0000</pubDate>
+      <sparkle:version>1.4.428</sparkle:version>
+      <sparkle:shortVersionString>1.4.428</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Unifies Settings into a single Cmd+, modal with This Channel | This Mac top tabs and dedicated side panels, strictly separates Connections vs Models vs Backup, streamlines the top bar with compact icons and v1.4.428 pill, and de-duplicates the channel sidebar.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.4.428/0b247a2935de-Story.Studio.KH.1.4.428-arm64.dmg"
+        length="265149945"
+        type="application/octet-stream"
+        sparkle:edSignature="ukcX7Hy4t2B5LLif5nLFQQUfJOgKDlah4QSoVTomTKbm+2E/8V7dJtqLsSKkuXL6riWExPXB2MUJk3/Hr1adDg==" />
+    </item>
+    <item>
       <title>1.4.427</title>
       <pubDate>Sat, 19 Dec 2026 11:58:12 -0000</pubDate>
       <sparkle:version>1.4.427</sparkle:version>
