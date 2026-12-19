@@ -146,15 +146,15 @@
     {
       "blurb" : "Turns an idea into a finished, upload-ready YouTube episode.",
       "bundle_id" : "com.storystudio.kh",
-      "bytes" : 265149945,
+      "bytes" : 265143986,
       "category" : "media",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/story-studio-1.4.428\/0b247a2935de-Story.Studio.KH.1.4.428-arm64.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/story-studio-1.5.0\/0f40aad6d79f-Story.Studio.KH.1.5.0-arm64.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/547dd3d56fd7-icon.png",
       "id" : "story-studio",
       "min_macos" : "12.0",
       "name" : "Story Studio KH",
-      "sha256" : "0b247a2935de088ae2f3a8547d969c23e39c99d230486706829b6ac273b2e944",
-      "version" : "1.4.428"
+      "sha256" : "0f40aad6d79f9e075e688a0f9a8658c7cc6a42da3aebd0fac9fadcfd0f456cda",
+      "version" : "1.5.0"
     },
     {
       "blurb" : "Posts one caption to your social accounts.",
@@ -170,6 +170,6 @@
       "version" : "0.5.6"
     }
   ],
-  "generated_at" : "2026-12-19T14:24:22.520Z",
+  "generated_at" : "2026-12-19T14:47:30.366Z",
   "schema" : 1
 }
