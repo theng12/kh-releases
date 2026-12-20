@@ -6,6 +6,19 @@
     <description>Hub Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.6.286</title>
+      <pubDate>Sun, 20 Dec 2026 00:21:41 -0000</pubDate>
+      <sparkle:version>0.6.286</sparkle:version>
+      <sparkle:shortVersionString>0.6.286</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Hub Studio KH 0.6.286 fixes fleet video segments being discarded when Gateway briefly refuses an artifact upload with HTTP 503 UPLOAD_BUDGET_BUSY. Hub now retries transient upload refusals and network resets with bounded jittered backoff, renews the lease heartbeat between tries, and uploads the same rendered MP4 without re-rendering. Permanent refusals such as 401, 403, 404 and 422 still fail immediately.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.286/a9a9d0ba3dd5-Hub.Studio.KH-0.6.286.dmg"
+        length="1583519232"
+        type="application/octet-stream"
+        sparkle:edSignature="gwaI2IZ2Tu0M1O0LoGJeS/77yOdvRdruMymovfC1XdC+HIhU8ukQn02KtI7ZTXonvhLmhMnZeCWRnvTaMATjDA==" />
+    </item>
+    <item>
       <title>0.6.285</title>
       <pubDate>Fri, 18 Dec 2026 07:31:12 -0000</pubDate>
       <sparkle:version>0.6.285</sparkle:version>
@@ -121,19 +134,6 @@
         length="1484917760"
         type="application/octet-stream"
         sparkle:edSignature="iHWjU/s0wgjQO8OkcFQrNMLMA+Q12a6taOvJELCzKSjMPbAhMEYi3V3r5M71wOZbB3maa5PRCTHnpml4uqw2Dw==" />
-    </item>
-    <item>
-      <title>0.6.276</title>
-      <pubDate>Sat, 12 Dec 2026 10:31:00 -0000</pubDate>
-      <sparkle:version>0.6.276</sparkle:version>
-      <sparkle:shortVersionString>0.6.276</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hub services now auto-start by default and always bind this Mac&#x27;s latest Tailscale and primary local LAN addresses automatically without manual network checkboxes or forgotten restarts.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.276/da1072913509-Hub.Studio.KH-0.6.276.dmg"
-        length="1484872192"
-        type="application/octet-stream"
-        sparkle:edSignature="XWE76YjlSQ5YSKEG5ywwGLRPEfHDfhApyDmh2ABr8G5MWXTaDmNfYuXuatxVpVa9u553jguvU7hlyGNSH8UjCg==" />
     </item>
   </channel>
 </rss>
