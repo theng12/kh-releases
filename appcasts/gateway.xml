@@ -11,6 +11,19 @@
     <description>The newest Gateway Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
+      <title>0.2.373</title>
+      <pubDate>Mon, 21 Dec 2026 11:05:23 -0000</pubDate>
+      <sparkle:version>0.2.373</sparkle:version>
+      <sparkle:shortVersionString>0.2.373</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Relax ACCOUNT_BALANCE_STALE hard lock when a worker observation is fresh, connected, signed in, ready, idle, and last-known balance covers the quote (matching unit), stamping a soft recheck_requested_at nudge that clears once a newer balance arrives. Keep hard refusals for disconnected, signed-out, stale-observation, unit-mismatched, held, and insufficient-balance accounts.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.373/17eb9fe645a5-Gateway.Studio.KH-0.2.373-be41a415-202612211103.dmg"
+        length="66921638"
+        type="application/octet-stream"
+        sparkle:edSignature="TqjjszjjPDdWXq1ipQgoOXmX3nJsI2sevCvpeSyS61fH+rVDRYm9tTgXRn768HK8b2jGjd66sWI0iW+I4ZYgAA==" />
+    </item>
+    <item>
       <title>0.2.372</title>
       <pubDate>Fri, 18 Dec 2026 09:47:03 -0000</pubDate>
       <sparkle:version>0.2.372</sparkle:version>
@@ -126,19 +139,6 @@
         length="69658544"
         type="application/octet-stream"
         sparkle:edSignature="hiyZn/N73Xk7WiNjGCQWrKl529COoIU/7jRJ4FgJGgEzWvYqJnYhh9NLLpBtODA/Fg+Triz3iWjvx4PcrRxtBg==" />
-    </item>
-    <item>
-      <title>0.2.363</title>
-      <pubDate>Sun, 13 Dec 2026 05:06:12 -0000</pubDate>
-      <sparkle:version>0.2.363</sparkle:version>
-      <sparkle:shortVersionString>0.2.363</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Every Hub Mac now gets its own row in Fleet, even when several Macs share the same Site — before, Macs in one Site overwrote each other and only one showed at a time. A Hub still holding another Mac&#x27;s entry is now told to join again instead of taking it over.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/gateway-0.2.363/06d431e4a104-Gateway.Studio.KH-0.2.363-0743e655-202612130505.dmg"
-        length="68264420"
-        type="application/octet-stream"
-        sparkle:edSignature="sC6CCJ4qaCUv1KSjIWetD/On2Mut6aZlKeotqs2rKeJ1fjt1rkXQ0vKiCRq4rGLfkAaYYP5jm26afCiTlAQDBg==" />
     </item>
   </channel>
 </rss>
