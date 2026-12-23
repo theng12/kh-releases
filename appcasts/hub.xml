@@ -6,6 +6,19 @@
     <description>Hub Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.6.287</title>
+      <pubDate>Wed, 23 Dec 2026 14:17:54 -0000</pubDate>
+      <sparkle:version>0.6.287</sparkle:version>
+      <sparkle:shortVersionString>0.6.287</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Surface measured and catalog peak RAM (peak_ram_gb) alongside minimum unified RAM and free-RAM floors in Hub&#x27;s catalog and Models UI. Add row hover tooltips and a clickable Specs modal card showing model RAM requirements, peak memory, disk size, and facts.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.287/2f636005d066-Hub.Studio.KH-0.6.287.dmg"
+        length="1583521792"
+        type="application/octet-stream"
+        sparkle:edSignature="wKtJJYw+0mdNGKs/ZyVMX/oXLuww1i1QqAoqGVBOGmpQBo/9QWQc95SaiZyL8UGC/N7b9wAuN6EADFxK4JJHBA==" />
+    </item>
+    <item>
       <title>0.6.286</title>
       <pubDate>Sun, 20 Dec 2026 00:21:41 -0000</pubDate>
       <sparkle:version>0.6.286</sparkle:version>
@@ -121,19 +134,6 @@
         length="1484893696"
         type="application/octet-stream"
         sparkle:edSignature="K3oIIzXyNURpR6jrWUGJVnfrhWPcf1GyARN312wUBPm5PCvifGL4nxYilnF27/n1yqhXGUlkAgFf/otxSe/PBA==" />
-    </item>
-    <item>
-      <title>0.6.277</title>
-      <pubDate>Sat, 12 Dec 2026 15:20:17 -0000</pubDate>
-      <sparkle:version>0.6.277</sparkle:version>
-      <sparkle:shortVersionString>0.6.277</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hub Studio KH 0.6.277 downloads, verifies, caches, and locally stages Gateway voice references and image/video reference images for Claim Pool jobs, fixing remote TTS cloning and Reference-to-Image / Image-to-Video execution.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/hub-0.6.277/bf161247693a-Hub.Studio.KH-0.6.277.dmg"
-        length="1484917760"
-        type="application/octet-stream"
-        sparkle:edSignature="iHWjU/s0wgjQO8OkcFQrNMLMA+Q12a6taOvJELCzKSjMPbAhMEYi3V3r5M71wOZbB3maa5PRCTHnpml4uqw2Dw==" />
     </item>
   </channel>
 </rss>
