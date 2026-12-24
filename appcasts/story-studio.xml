@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.6.0</title>
+      <pubDate>Thu, 24 Dec 2026 12:08:02 -0000</pubDate>
+      <sparkle:version>1.6.0</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Story Studio KH v1.6.0: adds Settings modal quick-search, live Storybook episode counts on Channels Home, Upload Center primary Upload CTAs and empty-state links, Storybook Dashboard Season/Status filters + batch Upload Sync, interactive World Map pin placement, extracted Cast modal with inline Emotion Variant generator, Cast search/filters/New Character, visual Beat Navigator, inline Voice QC audio players, Fleet Render machine strip + Retry Failed, and Live Studio synced VO audio playback with zoomable timeline and playhead needle.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.6.0/3b62664296b0-Story.Studio.KH.1.6.0-arm64.dmg"
+        length="265158817"
+        type="application/octet-stream"
+        sparkle:edSignature="N6hmo6P7BZT3LxmgfA8GttA91SfhL3ek40x6Z6oY0giBMnQtiTf3J9L2/DzCy8A06f44Z4wQiV/aINWYCkF5Aw==" />
+    </item>
+    <item>
       <title>1.5.5</title>
       <pubDate>Thu, 24 Dec 2026 10:35:59 -0000</pubDate>
       <sparkle:version>1.5.5</sparkle:version>
@@ -121,19 +134,6 @@
         length="265125630"
         type="application/octet-stream"
         sparkle:edSignature="dCsyvFQu/qEd8lEbXXnaWn5dT9h5v1lAsNJV+jt6knf1L1cjNA+p66lagHUVLyvp27kfvFZH15H+jIXzYkLtCg==" />
-    </item>
-    <item>
-      <title>1.4.425</title>
-      <pubDate>Sat, 19 Dec 2026 06:54:55 -0000</pubDate>
-      <sparkle:version>1.4.425</sparkle:version>
-      <sparkle:shortVersionString>1.4.425</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Adds Storybook-native Dashboard with episode readiness matrix, legacy EP01 fallback, Season Bible editor, AI Episode Pitcher, 4-Act Script Writer, Series State Advancement, live image asset generation, and interactive Canvas stage preview scrubber.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.4.425/9027e51111e0-Story.Studio.KH.1.4.425-arm64.dmg"
-        length="265112223"
-        type="application/octet-stream"
-        sparkle:edSignature="g5t90aq86n0IagWHa6vlsFB08lgM5qO+anK+bgVDS/qqZU4Fp7SLJlksj8XAolWpO4fTdApiON7kQH0Vk9ixCg==" />
     </item>
   </channel>
 </rss>
