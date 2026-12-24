@@ -6,6 +6,19 @@
     <description>Relay Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>0.3.67</title>
+      <pubDate>Thu, 24 Dec 2026 15:18:45 -0000</pubDate>
+      <sparkle:version>0.3.67</sparkle:version>
+      <sparkle:shortVersionString>0.3.67</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bundles Story Studio Extension 1.2.18 fixing Google Flow media CDN downloads (authenticated lh3.googleusercontent.com URLs, validated redirects, and in-tab fetch fallback).</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/relay-studio-0.3.67/cd4d0b187e68-Relay.Studio.KH_0.3.67_aarch64.dmg"
+        length="6212956"
+        type="application/octet-stream"
+        sparkle:edSignature="ruVjyRKebU95UnL6Z0ZtO2Cd8DOKtshaL36pUpV5q3CBTQ3GAtIvRl/x2dpvFkJldZGRFfQd7ID+WdcbAwoTDw==" />
+    </item>
+    <item>
       <title>0.3.66</title>
       <pubDate>Mon, 21 Dec 2026 10:56:00 -0000</pubDate>
       <sparkle:version>0.3.66</sparkle:version>
@@ -121,19 +134,6 @@
         length="6113686"
         type="application/octet-stream"
         sparkle:edSignature="171ja9tgvQMGPtq2VwZRg4DNNTL0TI7QXg5EutoMP8HFBinjA3TO0YOMeg2gYx+N7lNAcczVzu70W4l/2HbcAg==" />
-    </item>
-    <item>
-      <title>0.3.57</title>
-      <pubDate>Tue, 08 Dec 2026 17:44:45 -0000</pubDate>
-      <sparkle:version>0.3.57</sparkle:version>
-      <sparkle:shortVersionString>0.3.57</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.13</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Relay Studio KH 0.3.57 bundles Story Studio Extension 1.2.12 (idempotent MV3 alarm, storage.onChanged wake, 8s restart retry alarm, Veo 3.1 Lite I2V), wakes slow MV3 service workers and falls back to Chrome Extensions.*StorageItems seeding, clears stale prepared state on seed errors, and monitors Gateway ManagerView to wake/re-seed or recycle offline or unresponsive Chrome profiles after Gateway restarts.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/relay-studio-kh/releases/download/relay-studio-0.3.57/c1230c2285e9-Relay.Studio.KH_0.3.57_aarch64.dmg"
-        length="6112054"
-        type="application/octet-stream"
-        sparkle:edSignature="uC4DyDmyyDfHImJrL6sWmaep/q5O9b2k4RHO788oWROgnHOh0vkQ1/piyRUXvJXbyaY1UyyS6Qw6FCTNH51ECw==" />
     </item>
   </channel>
 </rss>
