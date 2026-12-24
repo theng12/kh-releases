@@ -15,17 +15,17 @@
     <description>The newest Business Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
-      <title>0.1.137</title>
-      <pubDate>Sun, 20 Dec 2026 04:42:34 -0000</pubDate>
-      <sparkle:version>0.1.137</sparkle:version>
-      <sparkle:shortVersionString>0.1.137</sparkle:shortVersionString>
+      <title>0.1.138</title>
+      <pubDate>Thu, 24 Dec 2026 07:06:00 -0000</pubDate>
+      <sparkle:version>0.1.138</sparkle:version>
+      <sparkle:shortVersionString>0.1.138</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Fixes false &#x27;changed elsewhere&#x27; conflicts when saving a product after editing its images, bundle items, or default label template. Keeps the product save queue revision token in sync with updates from image actions, label pinning, and bundle saves.</p>]]></description>
+      <description><![CDATA[<p>business-studio 0.1.138 is ready: Ship import pricing, container planning and wholesale promotions. Built and verified with the shared lock-less KH Studio signing pipeline.</p>]]></description>
       <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.137/907d7c8288e2-Business.Studio.KH-0.1.137.dmg"
-        length="256855951"
+        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.138/740a0a7f6d39-Business.Studio.KH-0.1.138.dmg"
+        length="256878953"
         type="application/octet-stream"
-        sparkle:edSignature="rUynPKQJoBXuO3EmYWfXDb7Twrn6L6odeLjIy1GUR2lRezGyTBTDt6ft3g4hzDTSUWH9damhuBanch8XsTFmCg==" />
+        sparkle:edSignature="lJE88xLGYANQB0J6qn890zboGUUTgY309q5IVYspERkie+gOWoyFZ/PWaHJF5Gp2hg/f86wDLnkJ1t/SWHpjBg==" />
     </item>
   </channel>
 </rss>
