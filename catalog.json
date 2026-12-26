@@ -3,15 +3,15 @@
     {
       "blurb" : "Product library, ERP, labels, catalogs and channels in one workspace.",
       "bundle_id" : "com.terranash.mediastudiokh",
-      "bytes" : 256869511,
+      "bytes" : 279263444,
       "category" : "business",
-      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/business-studio-0.1.140\/9b26f869109a-Business.Studio.KH-0.1.140.dmg",
+      "download_url" : "https:\/\/github.com\/theng12\/kh-releases\/releases\/download\/business-studio-0.1.142\/0a29d4247402-Business.Studio.KH-0.1.142.dmg",
       "icon_url" : "https:\/\/theng12.github.io\/kh-releases\/artifacts\/49e433d3a974-icon.png",
       "id" : "business-studio",
       "min_macos" : "12.0.0",
       "name" : "Business Studio KH",
-      "sha256" : "9b26f869109aeaac95abedc95d28100c2e93f6ef59d2b838a91666e4f19389ff",
-      "version" : "0.1.140"
+      "sha256" : "0a29d42474022b71b13e2367b23a35062348ab7856ab0a85d649f3b3ad6fd941",
+      "version" : "0.1.142"
     },
     {
       "blurb" : "Set the brightness of external monitors from the menu bar.",
@@ -170,6 +170,6 @@
       "version" : "0.5.6"
     }
   ],
-  "generated_at" : "2026-12-25T15:05:24.714Z",
+  "generated_at" : "2026-12-26T09:01:10.256Z",
   "schema" : 1
 }
