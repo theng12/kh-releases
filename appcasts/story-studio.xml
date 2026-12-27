@@ -6,6 +6,19 @@
     <description>Story Studio KH releases</description>
     <language>en</language>
     <item>
+      <title>1.6.4</title>
+      <pubDate>Sun, 27 Dec 2026 04:50:46 -0000</pubDate>
+      <sparkle:version>1.6.4</sparkle:version>
+      <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Demoted Creative Brief in Ideas Generator to a compact 1-line optional direction with Freedom &amp; Lenses inside Refine, unified YouTube Upload Center&#x27;s 5-step one-time setup in Overview with inline Mac Transfer Pace presets (including 1/week &amp; 2/week) clearly separated from YouTube Public Release Schedule, and polished all Upload Center tabs.</p>]]></description>
+      <enclosure
+        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.6.4/58b471091c77-Story.Studio.KH.1.6.4-arm64.dmg"
+        length="265173079"
+        type="application/octet-stream"
+        sparkle:edSignature="j2QEOv3TTD0wcwtAbPE+84zTCOruWmazj0+68yEEBayuMRVBUbXoqhwOiaaW35S0XN4B+bcrcjRWcoSv8WquAg==" />
+    </item>
+    <item>
       <title>1.6.3</title>
       <pubDate>Sun, 27 Dec 2026 04:19:44 -0000</pubDate>
       <sparkle:version>1.6.3</sparkle:version>
@@ -121,19 +134,6 @@
         length="265142827"
         type="application/octet-stream"
         sparkle:edSignature="+2U48sOmatEA//gzlqHPYP3RnNL5PQ6ulQB/1RWE1jDtwGt/JvhuhnHenQGvVYPCCgjrBH3k08e6U0Emmg+CBw==" />
-    </item>
-    <item>
-      <title>1.5.0</title>
-      <pubDate>Sat, 19 Dec 2026 14:37:50 -0000</pubDate>
-      <sparkle:version>1.5.0</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Launches Agent Studio (v1.5.0): connects official direct API accounts and local CLIs in Settings -&gt; Connections, adds Live Studio split-screen with SSE stage sync, multi-track timeline, and Undo-backed Agent Director, fixes the Canvas stage preview bridge, replaces top-bar emojis with flat SVG icons, adds clickable Cast detail modals, and adds AI Auto-Fill/Auto-Create Next Episode.</p>]]></description>
-      <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/story-studio-1.5.0/0f40aad6d79f-Story.Studio.KH.1.5.0-arm64.dmg"
-        length="265143986"
-        type="application/octet-stream"
-        sparkle:edSignature="oM+1wNTIHOIN3P36A4Rj9MImhGQhFdWH+PVs8UZzALPq9RNQRpI1gLfxoLLFsJr/pQSGk/nEoNw63v71wNfUCA==" />
     </item>
   </channel>
 </rss>
