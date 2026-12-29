@@ -15,17 +15,17 @@
     <description>The newest Business Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
-      <title>0.1.145</title>
-      <pubDate>Tue, 29 Dec 2026 13:24:57 -0000</pubDate>
-      <sparkle:version>0.1.145</sparkle:version>
-      <sparkle:shortVersionString>0.1.145</sparkle:shortVersionString>
+      <title>0.1.146</title>
+      <pubDate>Tue, 29 Dec 2026 14:03:31 -0000</pubDate>
+      <sparkle:version>0.1.146</sparkle:version>
+      <sparkle:shortVersionString>0.1.146</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Shipped all Bucket A and Bucket B audit upgrades in Business Studio KH 0.1.145, verified with 2,932 unit tests, 539 native tests, and independent critic sign-off (SATISFIED). Highlights: unified PO receiving &amp; supplier ledger with PO payments, Price Rules in POS &amp; Sales, loyalty redemption/reversal/expiry, cross-Mac SQLite sync for Units &amp; Container Planner drafts, dated Balance Sheet AR/AP, effective-dated Trade rates, and Export Center defaults &amp; history.</p>]]></description>
+      <description><![CDATA[<p>Fixed purchasing, goods receiving, and purchase return workflows: renamed Total Received Qty with live Good Qty calculation, separated gross cost / inventory valuation / damage claim values, and prevented double stock deductions on damage credits and replacements. Added receipt-to-PO partial receiving, idempotency guards, carton-to-piece unit conversion, receipt reconciliation details, purchase-cost defaults, and reconciled AP/inventory valuation in accounting statements.</p>]]></description>
       <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.145/13bbe10b5667-Business.Studio.KH-0.1.145.dmg"
-        length="261622719"
+        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.146/dda8a52648c7-Business.Studio.KH-0.1.146.dmg"
+        length="261630527"
         type="application/octet-stream"
-        sparkle:edSignature="ExHFWNMVByY2tfsow8kzq15mX7s7v49Ngm2vYvORvCV0HrPg/uS5Z+xdeUPCzKO9Q5qlLyXkGrPizTw8Y6n5BQ==" />
+        sparkle:edSignature="c5xWLOz9mpdEAW3aqXoyHy2JIOCw3RnWS3Ts/nwrkJQNPrxPgUnilNG/AB2FwG0zvy2wBfxAKHRE5totNfZ7DA==" />
     </item>
   </channel>
 </rss>
