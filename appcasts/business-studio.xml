@@ -15,17 +15,17 @@
     <description>The newest Business Studio KH for Macs that already have it.</description>
     <language>en</language>
     <item>
-      <title>0.1.143</title>
-      <pubDate>Mon, 28 Dec 2026 06:27:21 -0000</pubDate>
-      <sparkle:version>0.1.143</sparkle:version>
-      <sparkle:shortVersionString>0.1.143</sparkle:shortVersionString>
+      <title>0.1.144</title>
+      <pubDate>Tue, 29 Dec 2026 04:03:06 -0000</pubDate>
+      <sparkle:version>0.1.144</sparkle:version>
+      <sparkle:shortVersionString>0.1.144</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Shows the net landed cost per sellable square metre at the top of Tile Pricing, with a Copy button for system entry. The internal report uses the same four-decimal amount.</p>]]></description>
+      <description><![CDATA[<p>Completed a full tab-by-tab audit and fix pass across all 10 modules (0.1.144), verified with 2,926 unit tests, 539 native tests, and an independent critic sign-off. Fixed client-mode RPC parity, capability rules, branch dropdowns, stock/damaged qty handling, VAT input tax and People Overview SQL, Sales edit/payment accuracy, and UI/UX polish across ERP and studio modules.</p>]]></description>
       <enclosure
-        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.143/521b498b237b-Business.Studio.KH-0.1.143.dmg"
-        length="277715157"
+        url="https://github.com/theng12/kh-releases/releases/download/business-studio-0.1.144/1e3b949b4b6c-Business.Studio.KH-0.1.144.dmg"
+        length="261615547"
         type="application/octet-stream"
-        sparkle:edSignature="h+aHEaLy6E6jtMr2hhkIHyCT3Pa5mR0sY5ZVHdqdTBnJl66IcLO9IIiz77YMm/XT67iaDC0k/u2yWIbdCKdOCA==" />
+        sparkle:edSignature="sbku9Rya+c6oZNmF2XZ7xPqG6KAlh8TH1syFNinvhuq7n3bet2IovchbD8Ha/W/zgxQ7bMQockAKEbifik2kDg==" />
     </item>
   </channel>
 </rss>
